@@ -1,0 +1,26 @@
+This page describes the current RapidSMS Issue labeling taxonomy.  Wherever possible we should label our issues as much as possible.  currently the following labels have been defined.  
+
+h3. Areas
+
+*apps
+*core
+*deployment
+*documentation
+*webui
+
+h3. Types
+
+* bug
+* feature
+* task
+
+Bugs are bugs.  Features are features.  Tasks are anything _not code related_.
+
+h3. Status
+
+These are used for our commit management.  Please see [[Merge Procedures]] for how these are used.
+
+* review
+* fixme
+* merge
+* applied
