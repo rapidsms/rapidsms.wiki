@@ -1,3 +1,9 @@
+h3. Introduction
+
+Unfortunately the titles of github wiki pages cannot be edited... so please pretend that this page is entitled 'steering committees' because RapidSMS actually has _two_ steering committees! 
+*Technical Steering Committee maintains rapidsms code, reviews patches, applies patches, runs tests, and tries not to break everything.
+*Project Steering Committee worries about releases, documentation, project governance, and the membership of the aforementioned technical steering committee. 
+
 h3. RapidSMS Technical Steering Committee (TSC)
 
 *Inaugural RapidSMS Technical Steering Committee members (AKA core contributors, core developers, etc)*
