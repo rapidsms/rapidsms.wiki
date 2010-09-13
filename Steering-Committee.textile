@@ -2,18 +2,23 @@ h3. How It Will Happen
 
 Each Stakeholder (Individual or Organization) will nominate a one to two people to be members of the Steering Committee.  Unless this creates real contention this will decide the committee.  
 
-*Timeline*
-
-All nominations will be made by this Thursday, June 18th.
-
-*Temporary Core Commit Team*
-
-The temporary Core Commit Team are Schuyler, Cory Evan, Adam. They will follow the merge procedure.  They will be officially sanctified 
-by the Steering Committee upon it's creation.
 
 h3. RapidSMS Project Steering Committee (PSC)
 
     * Written by Schuyler Erle, based on OpenLayers Project Steering Committee (PSC) based on GDAL's PMC RFC based on Apache (probably)
+
+*Inaugural RapidSMS Project Steering Committee members*
+Evan Wheeler (UNICEF NY)
+Adam Mckaig (UNICEF NY)
+Sean Blaschke (UNICEF NY)
+Tim Akinbo (UNICEF Nigeria)
+Jeff Wishnie (ThoughtWorks)
+Cory Zue (Dimagi)
+Jonathan Jackson (Dimagi)
+Schuyler Erle (Entropy Free)
+Matt Berg (Millennium Village)
+
+Approved by members of the RapidSMS mailing list on 22 June 2009
 
 h3. Summary
 
