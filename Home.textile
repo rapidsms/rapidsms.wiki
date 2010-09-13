@@ -35,7 +35,7 @@ h2. Communication forums
 We have several canonical forms of communication. The complete list for this release is as follows:
 * Mailing list: http://groups.google.com/group/rapidsms
 * IRC: #rapidsms on freenode
-* Tickets/VCS/Wiki: http://github.com/unicefinnovation/rapidsms/tree/master (Note this is the master branch!)
+* Tickets/VCS/Wiki: http://github.com/rapidsms/rapidsms/tree/master (Note this is the master branch!)
 
 h2. General participation values
 
