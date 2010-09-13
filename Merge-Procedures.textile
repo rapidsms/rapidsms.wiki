@@ -1,7 +1,9 @@
+***proposed***
+
 # Contributor opens an issue, or comments on an existing issue, in the unicefinnovation/rapidsms issue tracker requesting a merge from their fork, including:
 ** a link to the fork to be merged
 ** a description of the functionality to be added, changed, or fixed
-** some kind of promise that the coding standards have been adhered to ;-)
+** some kind of promise that the [[Coding Standards]] have been adhered to ;-)
 # Contributor labels the issue "review"
 # Reviewer #1 reviews the proposed merge
 ** does the new code meet the coding standards for style, documentation, tests, etc.?
@@ -12,3 +14,5 @@
 # Reviewer #2 pulls down trunk to their local system and attempts to apply the merge
 ** if the merge succeeds, Reviewer #2 may push the merge up to trunk, label the issue "applied", and close the issue
 ** if the merge fails, Reviewer #2 may attempt to fix it manually, or comment on the issue and label it "fixme"
+
+Should we use "Gerrit":http://source.android.com/submit-patches/workflow ? Version 2 is a Java servlet (ew). 
