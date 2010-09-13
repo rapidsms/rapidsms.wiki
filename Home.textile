@@ -11,6 +11,7 @@ What is the product we are making to move towards our mission? The architecture 
 h1. How does RapidSMS work?
 
 Architecture lead puts an architecture diagram here.
+!http://mobilehacking.org/images/6/64/RapidSMSarchitecture.png!
 
 h1. What's the current status of development?
 
