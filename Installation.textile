@@ -1,1 +1,1 @@
-Go to http://docs.rapidsms.org
+Go to "http://docs.rapidsms.org":http://docs.rapidsms.org
