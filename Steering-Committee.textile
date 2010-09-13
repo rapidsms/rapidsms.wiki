@@ -1,15 +1,25 @@
+h2. How It Will Happen
 
-RapidSMS Project Steering Committee (PSC) ¶
+Each Stakeholder (Individual or Organization) will nominate a one to two people to be members of the Steering Committee.  Unless this creates real contention this will decide the committee.  
 
-    * Written by Schuyler Erle, based on OpenLayers Project Steering Committee (PSC) ¶
- based on GDAL's PMC RFC 
+h3. Timeline
+All nominations will be made by next Thursday, June 11th.
 
-Summary ¶
+h3. Temporary Core Commit Team
+
+The temporary Core Commit Team are Schuyler, Cory Evan, Adam. They will follow the merge procedure.  They will be officially sanctified 
+by the Steering Committee upon it's creation.
+
+h2. RapidSMS Project Steering Committee (PSC)
+
+    * Written by Schuyler Erle, based on OpenLayers Project Steering Committee (PSC) based on GDAL's PMC RFC based on Apache (probably)
+
+h2. Summary
 
 This document describes how the OpenLayers Project Steering Committee determines its membership, and makes decisions on OpenLayers project issues.
 
 In brief, the committee votes on proposals on the OpenLayers dev mailing list. Proposals are available for review for at least two days, and a single veto is sufficient to delay progress though ultimately a majority of members can pass a proposal.
-Detailed Process ¶
+Detailed Process 
 
    1. Proposals are written up and submitted on the OpenLayers dev mailing list for discussion and voting, by any interested party, not just committee members.
    2. Proposals need to be available for review for at least two business days before a final decision can be made.
@@ -24,7 +34,7 @@ Detailed Process ¶
   11. Addition and removal of members from the committee, as well as selection of a Chair should be handled as a proposal to the committee.
   12. The Chair adjudicates in cases of disputes about voting. 
 
-When is a Vote Required? ¶
+When is a Vote Required? 
 
     * Before any changes that could cause backward compatibility issues or changes the published API.
     * Before adding substantial amounts of new code.
@@ -32,11 +42,11 @@ When is a Vote Required? ¶
     * When releases should take place.
     * Anything that might be controversial. 
 
-Issues Requiring Unanimous Approval ¶
+Issues Requiring Unanimous Approval 
 
     * Changing the License for the project or repositories 
 
-Bootstrapping ¶
+Bootstrapping 
 
 Schuyler Erle, John Frank, Phil Lindsay, Christopher Schmidt, and Erik Uzureau declared to be the founding Project Steering Committee.
 
