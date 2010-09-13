@@ -16,3 +16,7 @@ When running on a physical machine with a hardware modem
 
 Miscellaneously good:
 * install ntp to keep system clock up to date
+** apt-get install ntp
+** /etc/init.d ntp stop
+** ntpdate -u pool.ntp.org
+** /etc/init.d ntp start
