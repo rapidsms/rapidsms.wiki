@@ -2,6 +2,7 @@
 ** Indent each level four spaces. Be sure to use spaces, and not tabs.
 ** Use CapitalizedCase for class names, underscored_words for method names.
 ** Be sure every class and method has docstrings.
+** All code must work in Python 2.5 and above.
 * All merges to the main RapidSMS trunk must include the following:
 ** Documentation
 ** Unit tests, if the merge adds or changes functionality in the core
