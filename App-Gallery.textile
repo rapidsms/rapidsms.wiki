@@ -42,6 +42,10 @@ h2. Utility Apps
 
 Utility functionality that could be useful across many apps.
 
+h3. Scheduler
+
+Set up periodic RapidSMS tasks using a cron-like interface.
+
 h3. Form 
 
 Define tokens, build forms, validate against db tables, and more.
