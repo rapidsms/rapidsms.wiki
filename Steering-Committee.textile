@@ -3,6 +3,7 @@ h2. How It Will Happen
 Each Stakeholder (Individual or Organization) will nominate a one to two people to be members of the Steering Committee.  Unless this creates real contention this will decide the committee.  
 
 h3. Timeline
+
 All nominations will be made by next Thursday, June 11th.
 
 h3. Temporary Core Commit Team
