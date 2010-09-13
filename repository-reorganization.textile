@@ -71,6 +71,7 @@ tostan
 tree
 
 h3. how can this happen
+
 *rapidsms cesspool*
 ewheeler has successfully merged rapidsms/rapidsms, ewheeler/rapidsms, jwishnie/rapidsms-tostan, and dimagi/rapidsms. successfully means it has been debugged to the point where it seems to be functional, but most apps have not been thoroughly reviewed. its down to one test failing and 17 test errors. 
 
