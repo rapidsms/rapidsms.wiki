@@ -5,6 +5,7 @@ h3. Areas
 These should describe what section of the code (or project) the issue is related to.
 
 * apps
+* backends
 * core
 * libs
 * deployment
