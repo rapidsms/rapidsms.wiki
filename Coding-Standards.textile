@@ -1,0 +1,11 @@
+* All code should be styled according to "PEP 8":http://www.python.org/dev/peps/pep-0008/
+** Indent each level four spaces. Be sure to use spaces, and not tabs.
+** Use CamelCase for classes, underscored_words for methods
+** Be sure every class and method has docstrings.
+* All merges to the main RapidSMS trunk must include the following:
+** Documentation
+** Unit tests, if the merge adds or changes functionality in the core
+* API classes and methods should be marked as such.
+** (How?)
+** The names and arguments to API methods must not be changed within a major version.
+** Additional arguments may be added to API methods within a major version *if* a default is provided.
