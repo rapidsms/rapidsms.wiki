@@ -1,5 +1,6 @@
 Our first public alpha release of RapidSMS (July 1, 2009)
 
+
 <b>Tusker team</b>
 
 * Evan (release manager)
@@ -35,3 +36,6 @@ Our first public alpha release of RapidSMS (July 1, 2009)
 * demonstration apps
 ** keyword responder
 ** "simple, generic forms":http://github.com/rapidsms/rapidsms/issues#issue/5
+
+<b>Current Status</b>
+* rapidsms/rapidsms repository now contains a merged version of ewheeler + adammck + czue + schuyler forks (as of 4 June 2009)
