@@ -12,6 +12,7 @@ Evan Wheeler (UNICEF NY)
 Adam Mckaig (UNICEF NY)
 Jeff Wishnie (ThoughtWorks)
 Cory Zue (Dimagi)
+Renaud Gaudin
 Schuyler Erle (Entropy Free)
 
 TSC approved by members of the RapidSMS PSC (IRC meeting 15 June 2009)
