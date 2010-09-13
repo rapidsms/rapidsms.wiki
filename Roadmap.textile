@@ -4,7 +4,7 @@ h3. RapidSMS version 0.2
 * pygsm consolidation (text + pdu mode, with ample test coverage)
 * i18n - commit to a common framework. perhaps based on gettext (see jwishnie/rapidsms-tostan)
 * do away with the 'rapidsms' script. django provides facilities for adding commands to manage.py, which is a more sensible approach
-* do something with library-apps like webapp, djangoadmin, ajax, export, etc. most people will always need these, and its confusing to have them in the ini file under apps. can we organize/ configure these differently?
+* do something with non-sms-apps like webapp, djangoadmin, ajax, export, etc. most people will always need these, and its confusing to have them in the ini file under apps. can we organize/ configure these differently?
 * fold most of the functionality of reporters and location apps into the core. we have apps called contacts, people, and reporters that more or less do the same thing. 'core people' should take care of representing people, arbitrarily-nested groups, and all the persistent backend/connection stuff. the implementation of 'core people' and 'core location' should be designed for extensibility, so its easy to add db fields to people or locations on a per-app and/or per-deployment case
 * formalize the idea of a deployment. as a start this could be a folder with canned ini files, but with an eye toward having grouped apps/config
-* make installation easier, and have a default config that does something basic
+* make installation easier, and have a default config of apps that do something -- like basic form creation so its easy to rapidly prototype sms data collection.
