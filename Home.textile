@@ -28,6 +28,8 @@ Our next release dates are:
 
 h1. Getting involved with RapidSMS
 
+How do new deployments start getting involved? What are the existing relationships between RapidSMS and deployment groups using it? Documentation team to get this written, with content assistance from support team.
+
 h2. Communication forums
 
 We have several canonical forms of communication. The complete list for this release is as follows:
