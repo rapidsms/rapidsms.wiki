@@ -18,11 +18,22 @@ Jonathan Jackson (Dimagi)
 Schuyler Erle (Entropy Free)
 Matt Berg (Millennium Village)
 
-Approved by members of the RapidSMS mailing list on 22 June 2009
+PSC approved by members of the RapidSMS (mailing list 22 June 2009)
+
+*Inaugural RapidSMS Technical Steering Committee members (AKA core contributors, core developers, etc)*
+Members of the technical steering committee guide the technical direction of RapidSMS code. TSC members have commit rights to the rapidsms/rapidsms repository and are responsible for reviewing and applying patches according to the [[merge procedures]] and [[coding standards]].
+Evan Wheeler (UNICEF NY)
+Adam Mckaig (UNICEF NY)
+Jeff Wishnie (ThoughtWorks)
+Cory Zue (Dimagi)
+Schuyler Erle (Entropy Free)
+
+TSC approved by members of the RapidSMS PSC (IRC meeting 15 June 2009)
+
 
 h3. Summary
 
-This document describes how the RapidSMSProject Steering Committee determines its membership, and makes decisions on RapidSMS project issues.
+This document describes how the RapidSMS Project Steering Committee determines its membership, and makes decisions on RapidSMS project issues.
 
 In brief, the committee votes on proposals on the RapidSMS dev mailing list. Proposals are available for review for at least two days, and a single veto is sufficient to delay progress though ultimately a majority of members can pass a proposal.
 
