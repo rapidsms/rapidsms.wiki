@@ -1,3 +1,1 @@
-The documentation will eventually live here: "http://docs.rapidsms.org/ubuntu_install.html":http://docs.rapidsms.org/ubuntu_install.html
-
-Installation instructions and whatnot are maintained in a separate project: http://github.com/rapidsms/rapidsms-documentation
+Go to http://docs.rapidsms.org
