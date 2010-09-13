@@ -1,6 +1,6 @@
 * All code should be styled according to "PEP 8":http://www.python.org/dev/peps/pep-0008/
 ** Indent each level four spaces. Be sure to use spaces, and not tabs.
-** Use CamelCase for classes, underscored_words for methods
+** Use CapitalizedCase for class names, underscored_words for method names.
 ** Be sure every class and method has docstrings.
 * All merges to the main RapidSMS trunk must include the following:
 ** Documentation
