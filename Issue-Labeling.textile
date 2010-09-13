@@ -2,6 +2,8 @@ This page describes the current RapidSMS Issue labeling taxonomy.  Wherever poss
 
 h3. Areas
 
+These should describe what section of the code (or project) the issue is related to.
+
 * apps
 * core
 * deployment
@@ -9,6 +11,8 @@ h3. Areas
 * webui
 
 h3. Types
+
+These describe the type of issue it is.
 
 * bug
 * feature
