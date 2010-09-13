@@ -2,95 +2,131 @@ The following is a list of the apps available to rapidsms.
 
 h2. SMS Apps
 
+These are SMS apps to provide functionality for end-user text-messaging.
+
 h3. Reporters 
+
 User, group, and location management.
 
 h3. Messaging 
+
 Bulk SMS sending. Ability to filter recipients.
 Depends on Reporters
 
 h3. Training 
+
 Intercepts outgoing error messages to allow administrators to send more helpful advice.
 
 h3. Responder 
+
 Define simple triggers and responses.
 
 h3. SocialSMS 
+
 Translates the concept of a mailing list / irc chat room to sms.
 
 h3. Poll 
+
 Broadcast, parse, and graph multiple choice, yes/no, or free-form questions.
 
 h3. Tree 
+
 Construct sms-navigable decision trees.
 
 h3. Question 
+
 ?
 
 
 h2. Utility Apps
 
+Utility functionality that could be useful across many apps.
+
 h3. Form 
+
 Define tokens, build forms, validate against db tables, and more.
 Other apps register forms and can define their own logic.
 
 h3. Supply 
+
 Basic inventory and transaction tracking.
 Kind of like Form, other apps register with Supply in order to use it.
 
 h3. Export 
+
 Adds links to html tables for easy exporting to excel.
 
 h3. Httptester 
+
 Simple interface for http backend to allow sms-less testing during development.
 (gotcha! add a [httptester] section to your ini file and provide the host and port of your http backend)
 
 h3. Injector 
+
 Define 'sender' and inject a message into rapidsms for normal processing as if it were actually sent by the 'sender'.
 
 h3. Patterns 
 
 Models for patterns to be used and shared by other apps.
 
+h3. i18n
+
+DB-driven internationalization app 
+
 h3. Stringcleaning 
+
 Cleans up incoming messages, correcting o's, i's and l's intended to be 0s or 1s, as well as extraneous punctuation marks.
 
 h3. Logger 
+
 Saves incoming and outgoing messages.
 
 h3. Counter 
+
 Counts messages.
 
 h3. Airtime 
+
 Pre-enter airtime PINs and define how frequently users are compensated for SMS costs they incur.
 
 h3. sms2irc 
+
 Forwards incoming and outgoing messages to an IRC channel.
 
 h3. Censor 
+
 Define naughty words that are replaced or stripped from outgoing messages.
 
 h3. default 
+
 Configure a default response for your application.
 
 h2. Django integration Apps
 
+These apps are used for the front-facing side of RapidSMS.
+
 h3. Webui 
+
 Provides a common look and feel for other apps, user authentication and permission control, as well as some handy frontend functionality.
 (gotcha! add login_redirect_irl=/ to the [django] section of your ini file)
 (gotcha! add a [webui] section to your ini file and define a list of anon_perms if you want to assign permissions to anonymous (non-logged-in) visitors)
 
 h3. Ajax 
+
 Provides an easy, standard way for apps' web portions to communicate with their app portions.
 
 h3. Admin 
+
 Makes apps' admin.py files work with django's admin.
 
 h3. django_extensions 
+
 Set of tools that make django development more pleasant.
 
 
 h2. Deployment-specific Apps
+
+Example full-blown RapidSMS deployments.  
 
 h3. Bednets 
 Uses Reporter, Form, and Supply apps to support bednet distribution in Nigeria.
