@@ -1,18 +1,31 @@
-__proposed__
+The following are the guidelines for committing code to the rapidsms core repository:
+
 
 # Contributor opens an issue, or comments on an existing issue, in the rapidsms/rapidsms issue tracker requesting a merge from their fork, including:
 ** a link to the fork to be merged
 ** a description of the functionality to be added, changed, or fixed
 ** some kind of promise that the [[Coding Standards]] have been adhered to ;-)
 # Contributor labels the issue __review__.
-# Reviewer #1 reviews the proposed merge
+# Contributor notifies the community of the pending patch via the google group.
+
+From here the process varies depending on whether the contributor submitting the patch is a committer or not.  
+
+*For committers:*
+ - The patch submitter waits some amount of time determined at his/her discretion, based on the size and scope of of the changes to allow any interested other developers to review.  A recommended amount of time is around a day for average-sized changes.
+ - If there is any feedback on the patch, the submitter should address that feedback before pushing the code.
+ - If there is no feedback, or only positive feedback, the committer runs tests and pushes the patch on his/her own.
+
+*For non committers:*
+- It is the patch submitters responsibility to nag the list until a committer can review the patch.
+- When the committer reviews the patch, if it looks good they notify the list that they are going to push it "in XX time".
+ - If there is any further feedback on the patch, the submitter or committer should address that feedback before pushing the code.
+ - If there is no feedback, or only positive feedback, the committer runs tests and pushes the patch on his/her own.
+
+When code is pushed, the original issue should be labeled __applied__, and (if appropriate) closed.
+
+*When reviewing code - things to consider:*
 ** does the new code meet the coding standards for style, documentation, tests, etc.?
 ** does the new code fit with the existing architecture of the project?
 ** does the new code change the existing architecture or API?
-** if the merge might be contentious, Reviewer #1 should post concerns to the mailing list.
-** if the merge looks like it might cause problems, Reviewer #1 leaves constructive criticism in the issue tracker, and labels the issue __fixme__.
-** if the code to be merged looks good, Reviewer #1 labels the the issue __merge__
-# Reviewer #2 pulls down trunk to their local system and attempts to apply the merge
-** if the merge fails, Reviewer #2 may attempt to fix it manually, or comment on the issue and label it __fixme__
-** if the merge succeeds, Reviewer #2 runs all unit tests on Python 2.5 and verifies that they succeed. If they don't, label the issue __fixme__.
-** Reviewer #2 pushes the merge up to trunk, label the issue __applied__, and close the issue
+** if the patch might be contentious, the reviewer should post concerns to the mailing list.
+** if the patch looks like it might cause problems, the reviewer should leave constructive criticism in the issue tracker, label the issue __fixme__, and respond over the mailing list.
