@@ -82,6 +82,8 @@ http://github.com/ewheeler/rapidsms-core
 http://github.com/ewheeler/rapidsms-contrib-apps
 http://github.com/ewheeler/rapidsms-community-apps
 
+to split your own rapidsms repository, follow these instructions: http://gist.github.com/230293
+
 In the rapidsms-core repository, I added rapidsms-contrib-apps as a submodule (contrib/apps) and rapidsms-community-apps as a submodule (apps). Submodules are tricky to update (doesnt happen automatically). This guy explains them pretty well: http://daniel.collectiveidea.com/blog/2008/4/9/git-submodules
 I made some small changes so that rapidsms loads apps from both apps and contrib/apps. I also had to rename our admin app to djangoadmin, because django was getting thoroughly confused by it.  If you are inclined, please try cloning rapidsms-core and let me know how the submodules work for you.
 
