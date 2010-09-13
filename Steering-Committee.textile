@@ -1,6 +1,17 @@
-h3. How It Will Happen
+h3. RapidSMS Technical Steering Committee (TSC)
 
-Each Stakeholder (Individual or Organization) will nominate a one to two people to be members of the Steering Committee.  Unless this creates real contention this will decide the committee.  
+*Inaugural RapidSMS Technical Steering Committee members (AKA core contributors, core developers, etc)*
+Members of the technical steering committee guide the technical direction of RapidSMS code. TSC members have commit rights to the rapidsms/rapidsms repository and are responsible for reviewing and applying patches according to the [[merge procedures]] and [[coding standards]].
+Evan Wheeler (UNICEF NY)
+Adam Mckaig (UNICEF NY)
+Jeff Wishnie (ThoughtWorks)
+Cory Zue (Dimagi)
+Schuyler Erle (Entropy Free)
+
+TSC approved by members of the RapidSMS PSC (IRC meeting 15 June 2009)
+
+
+
 
 
 h3. RapidSMS Project Steering Committee (PSC)
@@ -19,17 +30,6 @@ Schuyler Erle (Entropy Free)
 Matt Berg (Millennium Village)
 
 PSC approved by members of the RapidSMS (mailing list 22 June 2009)
-
-*Inaugural RapidSMS Technical Steering Committee members (AKA core contributors, core developers, etc)*
-Members of the technical steering committee guide the technical direction of RapidSMS code. TSC members have commit rights to the rapidsms/rapidsms repository and are responsible for reviewing and applying patches according to the [[merge procedures]] and [[coding standards]].
-Evan Wheeler (UNICEF NY)
-Adam Mckaig (UNICEF NY)
-Jeff Wishnie (ThoughtWorks)
-Cory Zue (Dimagi)
-Schuyler Erle (Entropy Free)
-
-TSC approved by members of the RapidSMS PSC (IRC meeting 15 June 2009)
-
 
 h3. Summary
 
