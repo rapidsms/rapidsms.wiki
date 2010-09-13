@@ -30,3 +30,9 @@ External sources include:
 h2.  Router 
 
 Core code that distributes messages from Backends to Apps and which delivers messages from Apps to Backends.
+
+h2. WebUI
+
+A Django application that presents a unified web UI for all the installed and active Apps that have UI components.
+
+Currently WebUI presents a 'dashboard' overview and tabs for each App with a UI.
