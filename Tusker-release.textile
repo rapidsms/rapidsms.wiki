@@ -1,5 +1,7 @@
 Our first public alpha release of RapidSMS (July 1, 2009)
+
 <b>Tusker team</b>
+
 * Evan (release manager)
 * Schuyler (architecture lead)
 * Tim (QA lead)
