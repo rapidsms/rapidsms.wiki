@@ -129,28 +129,36 @@ h2. Deployment-specific Apps
 Example full-blown RapidSMS deployments.  
 
 h3. Bednets 
+
 Uses Reporter, Form, and Supply apps to support bednet distribution in Nigeria.
 
 h3. MCTC 
+
 Coordinates community health workers, analyzes health indicators, and tracks patient records in Kenya.
 
 
 h2. Simple / fun / example / other Apps
 
 h3. Math 
+
 Send a problem, receive a solution.
 
 h3. Echo 
+
 Send a message, receive the message.
 
 h3. Fail 
+
 Does everything wrong on purpose.
 
 h3. Fortune 
+
 Fortune teller for *nix systems.
 
 h3. ezsms 
+
 Easily construct many simple apps in a single file.
 
 h3. modelrelationship 
+
 Generically define relationships between any two models (should be removed?)
