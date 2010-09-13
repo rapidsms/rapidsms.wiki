@@ -1,8 +1,10 @@
 Most rapidsms development happens in VI or Emacs, but rapisms can be built and run from within Eclipse using PyDev.  If you are using Eclipse there are a few things you _must_ do in order to adhere to the coding standards.  These instructions were written for Eclipse 3.3 and PyDev 1.4.4.
 
 h3. Change your tab-key to four spaces.  This must be done in two places in your preferences:
+
 # Under General->Editors->Text Editors: set displayed tab width to "4" and check the box that says "Insert spaces for tabs"
 # Under PyDev->Editor: set tab length to "4" and check the box that says "Replace tabs with spaces when typing?"
 
 h3. Change your newlines from windows style to Unix:
+
 # Under General->Workspace set "New text file line delimiter" to Unix.
