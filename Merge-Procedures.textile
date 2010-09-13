@@ -1,6 +1,6 @@
 __proposed__
 
-# Contributor opens an issue, or comments on an existing issue, in the unicefinnovation/rapidsms issue tracker requesting a merge from their fork, including:
+# Contributor opens an issue, or comments on an existing issue, in the rapidsms/rapidsms issue tracker requesting a merge from their fork, including:
 ** a link to the fork to be merged
 ** a description of the functionality to be added, changed, or fixed
 ** some kind of promise that the [[Coding Standards]] have been adhered to ;-)
