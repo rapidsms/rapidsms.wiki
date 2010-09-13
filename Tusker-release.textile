@@ -28,9 +28,10 @@ Our first public alpha release of RapidSMS (July 1, 2009)
 * logging
 * sessions
 * email backend
+* "gsm backend":http://github.com/rapidsms/rapidsms/issues#issue/2
 * documentation
-* scheduling framework
+* "scheduling framework":http://github.com/rapidsms/rapidsms/issues#issue/7
 * restart and recover scripts
 * demonstration apps
 ** keyword responder
-** simple, generic forms 
+** "simple, generic forms":http://github.com/rapidsms/rapidsms/issues#issue/5
