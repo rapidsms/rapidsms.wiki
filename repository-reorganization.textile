@@ -73,9 +73,7 @@ tree
 h3. how can this happen
 
 *rapidsms cesspool*
-ewheeler has successfully merged rapidsms/rapidsms, ewheeler/rapidsms, jwishnie/rapidsms-tostan, and dimagi/rapidsms. successfully means it has been debugged to the point where it seems to be functional, but most apps have not been thoroughly reviewed. its down to one test failing and 17 test errors. 
-
-ewheeler has merged most of adammck/rapidsms, but there is one feature that requires python 2.6. once there is a patch that will work with 2.5, ewheeler will complete and push these to ewheeler/rapidsms
+ewheeler has successfully merged rapidsms/rapidsms, ewheeler/rapidsms, jwishnie/rapidsms-tostan, dimagi/rapidsms, and adammck/rapidsms. successfully means it has been debugged to the point where it seems to be functional, but most apps have not been thoroughly reviewed. its down to one test failing and 16 test errors. 
 
 *merge-a-polooza*
 one day blitz of merging and testing! TSC members in IRC coordinating the pushing and pulling
