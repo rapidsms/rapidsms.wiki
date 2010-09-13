@@ -8,6 +8,10 @@ h1. What is RapidSMS?
 
 What is the product we are making to move towards our mission? The architecture lead, release manager, and feature champions will write this. The architecture lead will be the benevolent dictator on this item.
 
+h1. How does RapidSMS work?
+
+Architecture lead puts an architecture diagram here.
+
 h1. What's the current status of development?
 
 This section will be fleshed in and owned by the release manager.
@@ -38,6 +42,8 @@ h2. General participation values
 * Ask forgiveness, not permission. A bad answer is often better than no answer or a good answer too late; <b>if you're <i>really</i> lost, the answer is "flaming ponies."</b>
 
 h1. Roles
+
+Each position-holder for this release is expected to hold meetings/office-hours for at least 30 minutes a week at a preannounced time, during which they will work on their area of responsibility. They are also expected to email a weekly status report to the rest of the community. Since this is the first time any of these positions will be held, emphasis is on defining the roles of each team and putting a procedure in place to select and train one's successors.
 
 Roles for the first release have yet to be assigned. They are: 
 
