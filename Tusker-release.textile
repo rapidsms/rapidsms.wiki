@@ -1,0 +1,34 @@
+Our first public alpha release of RapidSMS (July 1, 2009)
+<b>Tusker team</b>
+* Evan (release manager)
+* Schuyler (architecture lead)
+* Tim (QA lead)
+* Meredith (Docs lead)
+* Matt (communications lead)
+* Sean (support lead)
+* Solomon (infrastructure lead)
+* Chris, Merrick, Andris, Cory (feature champions)
+* Adam, Jeff, John, Erica, Rowena (I will code/do stuff, just tell me what AKA minions of awesome)
+
+<b>Shipping features</b>
+
+* web ui
+** authentication & permissions
+** graphing
+* reporters & groups + reportees & groups
+* user-to-user messaging
+* message blasting
+* basic message parsing
+* data export
+* unit testing
+* i18n
+* help harness
+* logging
+* sessions
+* email backend
+* documentation
+* scheduling framework
+* restart and recover scripts
+* demonstration apps
+** keyword responder
+** simple, generic forms 
