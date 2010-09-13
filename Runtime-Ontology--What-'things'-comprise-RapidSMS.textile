@@ -36,3 +36,5 @@ h2. WebUI
 A Django application that presents a unified web UI for all the installed and active Apps that have UI components.
 
 Currently WebUI presents a 'dashboard' overview and tabs for each App with a UI.
+
+!http://mobilehacking.org/images/6/64/RapidSMSarchitecture.png!
