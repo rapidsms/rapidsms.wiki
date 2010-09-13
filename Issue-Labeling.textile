@@ -1,12 +1,12 @@
-This page describes the current RapidSMS Issue labeling taxonomy.  Wherever possible we should label our issues as much as possible.  currently the following labels have been defined.  
+This page describes the current RapidSMS Issue labeling taxonomy.  Wherever possible we should label our issues as much as possible.  Currently the following labels have been defined.  
 
 h3. Areas
 
-*apps
-*core
-*deployment
-*documentation
-*webui
+* apps
+* core
+* deployment
+* documentation
+* webui
 
 h3. Types
 
