@@ -132,6 +132,10 @@ h3. Bednets
 
 Uses Reporter, Form, and Supply apps to support bednet distribution in Nigeria.
 
+h3. IPD
+
+Supports the Polio OPV campaign in deployment in Nigeria
+
 h3. MCTC 
 
 Coordinates community health workers, analyzes health indicators, and tracks patient records in Kenya.
