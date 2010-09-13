@@ -1,0 +1,77 @@
+h3. current organization
+
+all apps are in the same repository as the core code. this means that only TSC members can apply patches (including docstring documentation, etc).
+because of this, there hasn't been concerted development on some of the apps that need it. for example, apps involved in a malnutrition deployment have been forced in to no less than four repositories -- preventing unicef and millennium villages developers from working on a unified malnutrition suite
+mvp, unicef, and dimagi all have upcoming rapidsms deployments that will require code development. several deal with malnutrition and effort ought to be made to work on the same set of apps for malnutrition deployments. major rapidsms features and improvements have historically been driven by programmers working on deployments in the field. we have a big opportunity here for all these stakeholders to develop on a shared codebase, rather than in the fractured, divergent forks we have now
+
+h3. ideal organization
+
+ideally each app would live in its own repository. however, this isnt feasible in the near-term due to outstanding problems with interapp dependencies. development on one app would quickly break any interactions with apps that depend on it, etc. until we have a sensible system for managing app dependencies, the ideal organization of apps will have to wait
+there are also desires for deployment-specific repositories/forks that would include the several apps needed for a malnutrition deployment, for example. similarly, several outstanding issues mean this isnt feasible in the near-term. 
+
+the proposed first step, below, will move things in a direction that is closer to both of these ideal scenarios than our current fractured array of divergent development that keeps people asking 'which fork has the most current version of the particular apps i want to use', which can lead to someone working on top of not-current core code.
+
+h3. proposed first step
+
+move all apps out of the rapidsms/rapidsms repository into two app repositories: rapidsms/rapidsms-contrib-apps & rapidsms/rapidsms-community-apps (please suggest better names)
+
+*rapidsms/rapdisms-contrib-apps*
+rapidsms/rapidsms-contrib-apps will have different merge procedures (more committers) than the rapidsms/rapidsms core code to lower the barrier to collaboration and app-level feature development. the rapidsms-contrib-apps would be the most critical, general apps that rely heavily on other critical, general apps. these are the apps with the most to gain from concerted effort and the most to lose from divergent development. having less-strict commit rights will also encourage contribution to app documentation
+
+proposed rapidsms-contrib-apps:
+admin
+ajax
+export
+httptester
+i18n
+locations
+logger
+messaging
+reporters
+training
+webapp
+
+*rapidsms/rapidsms-community-apps*
+rapidsms/rapidsms-community-apps will also have different merge procedures and even more committers. the commit rights for this repository will be much more relaxed than core or contrib repos. this will allow us to house much more of the rapidsms app ecosystem in the same place. a lower barrier to entry will also encourage the ecosystem to expand and for application developers to collaborate much more easily.
+
+proposed rapidsms-community-apps:
+airtime
+bednets
+censor
+contacts
+counter
+default
+django_extensions
+echo
+ezsms
+fail
+form
+fortune
+iavi
+injector
+ipd
+math
+modelrelationship
+nodegraph
+patterns
+poll
+querylog
+questions
+quickforms
+responder
+sms2irc
+smsforum
+socialsms
+stringcleaning
+supply
+tostan
+tree
+
+h3. how can this happen
+
+*merge-a-polooza*
+one day blitz of merging and testing! TSC members in IRC coordinating the pushing and pulling
+jwishnie will be up in the air for the next two weeks (literally! http://www.pacskyways.com/blogs/jeff). can Rowena fill in for him?
+adammck is headed to rwanda for a deployment on tuesday
+we won't be able to make feature-by-feature or issue-by-issue patches to core. are we ok with suspending or amending merge procedures?
+our current merge procedures don't seem to be working well for unicef or mvp (way to go dimagi!), so this may also be an opportunity to test out some other methods
