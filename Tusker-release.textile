@@ -10,7 +10,7 @@ Our first public alpha release of RapidSMS (July 1, 2009)
 * Sean (support lead)
 * Solomon (infrastructure lead)
 * Chris, Merrick, Andris, Cory (feature champions)
-* Adam, Jeff, John, Rowena (I will code/do stuff, just tell me what AKA minions of awesome)
+* Adam, Jeff, Jon, Rowena (I will code/do stuff, just tell me what AKA minions of awesome)
 
 <b>Shipping features</b>
 
