@@ -1,0 +1,6 @@
+Installation instructions and whatnot are maintained in a separate project: http://github.com/rapidsms/rapidsms-documentation
+
+Please see the rapidsms-documentation project for the latest instructions. We'll try to provide links here, but we won't promise we'll be good about it.
+
+
+http://github.com/rapidsms/rapidsms-documentation/blob/c8368afba78d306a0eaaf0ae75ed7303d0e20d68/ubuntu_install.rst
