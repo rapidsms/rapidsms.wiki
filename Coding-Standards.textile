@@ -1,5 +1,9 @@
 * All code should be styled according to "PEP 8":http://www.python.org/dev/peps/pep-0008/
 ** Indent each level four spaces. Be sure to use spaces, and not tabs.
+*** Add the following two lines to the beginning of your files to automatically configure many text editors (VI, Emacs) to do this automatically:
+<pre>#!/usr/bin/env python@
+@# vim: ai ts=4 sts=4 et sw=4@</pre>
+*** If you are using Eclipse for develpment, please read the [[Eclipse Configuration]].
 ** Use CapitalizedCase for class names, underscored_words for method names.
 ** Be sure every class and method has docstrings.
 ** All code must work in Python 2.5 and above.
