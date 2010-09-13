@@ -78,7 +78,7 @@ ewheeler has successfully merged rapidsms/rapidsms, ewheeler/rapidsms, jwishnie/
 *merge-a-polooza*
 one day blitz of merging and testing! TSC members in IRC coordinating the pushing and pulling
 jwishnie will be up in the air for the next two weeks (literally! http://www.pacskyways.com/blogs/jeff). can Rowena fill in for him?
-adammck is headed to rwanda for a deployment on tuesday
+adammck is headed to rwanda for a deployment on saturday
 
 we won't be able to make feature-by-feature or issue-by-issue patches to core. are we comfortable with temporarily suspending or amending merge procedures?
 our current merge procedures don't seem to be working well for unicef or mvp (way to go dimagi!), so this may also be an opportunity to test out some other methods
