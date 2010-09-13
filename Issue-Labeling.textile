@@ -6,6 +6,7 @@ These should describe what section of the code (or project) the issue is related
 
 * apps
 * core
+* libs
 * deployment
 * documentation
 * webui
