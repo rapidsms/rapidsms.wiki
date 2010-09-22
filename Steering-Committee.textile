@@ -6,7 +6,7 @@ Unfortunately the titles of github wiki pages cannot be edited... so please pret
 
 h3. RapidSMS Technical Steering Committee (TSC)
 
-*Inaugural RapidSMS Technical Steering Committee members (AKA core contributors, core developers, etc)*
+*RapidSMS Technical Steering Committee members (AKA core contributors, core developers, etc)*
 Members of the technical steering committee guide the technical direction of RapidSMS code. TSC members have commit rights to the rapidsms/rapidsms repository and are responsible for reviewing and applying patches according to the [[merge procedures]] and [[coding standards]].
 Evan Wheeler (UNICEF NY)
 Adam Mckaig (UNICEF NY)
@@ -14,10 +14,9 @@ Jeff Wishnie (ThoughtWorks)
 Cory Zue (Dimagi)
 Renaud Gaudin
 Schuyler Erle (Entropy Free)
+Tobias McNulty (Caktus)
 
 TSC approved by members of the RapidSMS PSC (IRC meeting 15 June 2009)
-
-
 
 
 
