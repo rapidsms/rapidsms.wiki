@@ -1,5 +1,3 @@
-(The wiki as a whole is owned by the communications lead)
-
 h1. The RapidSMS Community Mission
 
 What is the mission of the RapidSMS community? What problems do you solve for whom? The steering committee will write this.
@@ -63,6 +61,6 @@ Roles for the first release have yet to be assigned. They are:
 * feature champions (1 per major feature) - responsible for driving forward development on major features for a release. Can accept commits to the features they champion.
 * QA lead - responsible for encouraging others to find bugs; responsible for the quality of bugs in the ticket tracker, and accountable to the release manager for providing an up-to-date status report on how close a release is to the features list desired. Owns the ticket tracker.
 * documentation lead - responsible for creating and maintaining guides, tutorials, howtos, and any information on the wiki. Owns the wiki.
-* communications lead - responsible for keeping everyone in the community up to date on recent happenings, including ensuring that all groups submit weekly reports. Also responsible for marketing, outreach, newbie-welcoming, and serving as a PR point of contact for interested third parties.
+* communications lead - responsible for keeping everyone in the community up to date on recent happenings, including ensuring that all groups submit weekly reports. Also responsible for marketing, outreach, newbie-welcoming, and serving as a PR point of contact for interested third parties. The wiki as a whole is owned by the communications lead.
 * support lead - responsible for gathering feedback from deployments and ensuring that the appropriate people take action on it; responsible for making sure deployments get appropriate responses for every piece of feedback they provide.
 * infrastructure lead - responsible for installing, upgrading, maintaining, monitoring, and provisioning IT resources (mailing list, wiki, etc.) to community members who need them. Owns the IRC channel.
