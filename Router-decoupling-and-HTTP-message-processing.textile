@@ -32,8 +32,7 @@ h2. Proposal
 * Each *gateway* will manifest its own URL that handles outgoing messages and queues them up for delivery to the modem (or whatever)
 * The *router* class will be configurable from the settings file, so it may be swapped out with a new implementation if desired.
 * RapidSMS will ship with several *router* implementations, including a simple blocking class (the default for development and testing), one that uses celery to queue incoming and/or outgoing messages, and one that uses the database and threads to queue incoming and outgoing messages.
-* Test cases include a method to send messages to a test backend, which is simply a wrapper to TestClient.post with the appropriate URL
-* During testing, outgoing messages are delivered to a test backend, much in the same way that mail is sent in Django currently (and can be intercepted/inspected from the test suite)
+* Test cases include a method to easily send messages to a test backend, as well as continue to support scripted tests
 
 h2. Issues/Questions
 
