@@ -1,9 +1,9 @@
 This is a proposal to decouple/split up the RapidSMS route process in several key places and begin processing all SMSes in normal HTTP requests.  It is still under construction so feel free to add additional resources or clarifications as you see fit.  Any major changes should be discussed on the mailing list before being made.
 
 For more information, follow the corresponding threads on the rapidsms mailing list:
-"Router Decoupling and HTTP Message Processing":http://groups.google.com/group/rapidsms/browse_thread/thread/18b053d468e699f3
-"An alternative router -- rapidsms-threadless-router":http://groups.google.com/group/rapidsms/browse_thread/thread/b6059e8082fb2a0f
-"pygsm-gateway - a better model for integrating non-HTTP backends with RapidSMS":http://groups.google.com/group/rapidsms/browse_thread/thread/a146763b79421efb
+* "Router Decoupling and HTTP Message Processing":http://groups.google.com/group/rapidsms/browse_thread/thread/18b053d468e699f3
+* "An alternative router -- rapidsms-threadless-router":http://groups.google.com/group/rapidsms/browse_thread/thread/b6059e8082fb2a0f
+* "pygsm-gateway - a better model for integrating non-HTTP backends with RapidSMS":http://groups.google.com/group/rapidsms/browse_thread/thread/a146763b79421efb
 
 h2. Justification
 * The route process as it currently stands is complicated; it includes a number of threads and the ways in which they interact is not always intuitive
