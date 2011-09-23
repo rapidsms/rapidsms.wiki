@@ -25,5 +25,5 @@ h2. Proposal
 * During testing, outgoing messages are delivered to a test backend, much in the same way that mail is sent in Django currently (and can be intercepted/inspected from the test suite)
 
 h2. Issues/Questions
-* What to do with all the backends in rapidsms.backends?
+* What to do with all the backends in rapidsms.backends (e.g., the email backend)?
 * Can any of the backends currently in core be eliminated during the refactor?
