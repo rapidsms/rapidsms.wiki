@@ -1,10 +1,8 @@
-This is a proposal to decouple/split up the RapidSMS route process in several key places and begin processing all SMSes in normal HTTP requests.  It is still largely under construction and does not represent an official plan for the project.
+This is a proposal to decouple/split up the RapidSMS route process in several key places and begin processing all SMSes in normal HTTP requests.  It is still under construction so feel free to add additional resources or clarifications as you see fit.  Any major changes should be discussed on the mailing list before being made.
 
-For more information, follow the corresponding thread on the rapidsms mailing list:
-"groups.google.com/group/rapidsms/browse_thread/thread/18b053d468e699f3":http://groups.google.com/group/rapidsms/browse_thread/thread/18b053d468e699f3
-
-To track the code (in progress), see:
-"github.com/tobiasmcnulty/rapidsms-core-dev/compare/route-decouple":http://github.com/tobiasmcnulty/rapidsms-core-dev/compare/route-decouple
+For more information, follow the corresponding threads on the rapidsms mailing list:
+"Router Decoupling and HTTP Message Processing":http://groups.google.com/group/rapidsms/browse_thread/thread/18b053d468e699f3
+"pygsm-gateway - a better model for integrating non-HTTP backends with RapidSMS":http://groups.google.com/group/rapidsms/browse_thread/thread/a146763b79421efb
 
 h2. Justification
 * The route process as it currently stands is complicated; it includes a number of threads and the ways in which they interact is not always intuitive
@@ -12,20 +10,17 @@ h2. Justification
 * Automated testing is difficult and inefficient, because the router (and all its threads) needs to be started/stopped for each test
 
 h2. Proposal
-* Separate each backend into its own process
-* Backends communicate to RapidSMS core via HTTP; e.g., the backend process polls for messages and posts them to the configured Django URL
-* Optionally remove the part of the backend that actually communicates with the modem (or whatever) from RapidSMS proper - make it live as an independent project
-* Backends are implemented on the Django side as one URL per backend, which extracts the incoming message from the HTTP request and passes it to the router for handling (all of which happens the same thread)
-* Backends manifest their own URL that handles outgoing messages and queues them up for delivery to the modem (or whatever)
+* Separate the grunt work of each backend into its own process and call it a *gateway*.  Kannel and pygsm-gateway are examples of *gateway* implementations
+* *Gateways* communicate to RapidSMS via HTTP; e.g., the *gateway* process polls for messages and posts them to the configured Django URL for that *gateway's* *backend*
+* Maintain official *gateways* in separate code repositories, but ship them with RapidSMS
+* Each *backend* is implemented as Django app with one or more URLs; the corresponding view extract the incoming message from the HTTP request and passes it to the router for handling
+* *Backend* views will be implemented using Django 1.3's "generic views":https://docs.djangoproject.com/en/dev/topics/class-based-views/
+* Each *gateway* will manifest its own URL that handles outgoing messages and queues them up for delivery to the modem (or whatever)
+* The *router* class will be configurable from the settings file, so it may be swapped out with a new implementation if desired.
+* RapidSMS will ship with several *router* implementations, including a simple blocking class (the default for development and testing), one that uses celery to queue incoming and/or outgoing messages, and one that uses the database and threads to queue incoming and outgoing messages.
 * Test cases include a method to send messages to a test backend, which is simply a wrapper to TestClient.post with the appropriate URL
 * During testing, outgoing messages are delivered to a test backend, much in the same way that mail is sent in Django currently (and can be intercepted/inspected from the test suite)
 
 h2. Issues/Questions
 * What to do with all the backends in rapidsms.backends?
 * Can any of the backends currently in core be eliminated during the refactor?
-* It could be cumbersome to create a separate HTTP server for each of these backends
-* Should each backend live as its own project, external to RapidSMS, or remain integrated as part of the core?
-* If you have multiple backends running on the same host, how are URLs and ports configured?
-
-h2. Potential Implementations
-(TBD)
