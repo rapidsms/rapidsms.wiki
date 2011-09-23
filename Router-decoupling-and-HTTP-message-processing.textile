@@ -15,7 +15,7 @@ h2. Related Code
 * "github.com/nyaruka/rapidsms-httprouter":https://github.com/nyaruka/rapidsms-httprouter
 * "github.com/caktus/rapidsms-threadless-router":https://github.com/caktus/rapidsms-threadless-router
 * "github.com/caktus/pygsm-gateway":https://github.com/caktus/pygsm-gateway
-* "github.com/developmentseed/slingshotSMS": https://github.com/developmentseed/slingshotSMS - wraps pygsm with an http api
+* "github.com/developmentseed/slingshotSMS":https://github.com/developmentseed/slingshotSMS - wraps pygsm with an http api
 
 h2. Justification
 
