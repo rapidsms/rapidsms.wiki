@@ -16,7 +16,7 @@ h2. Proposal
 * Separate the grunt work of each backend into its own process and call it a *gateway*.  Kannel and pygsm-gateway are examples of *gateway* implementations
 * *Gateways* communicate to RapidSMS via HTTP; e.g., the *gateway* process polls for messages and posts them to the configured Django URL for that *gateway's* *backend*
 * Maintain official *gateways* in separate code repositories, but ship them with RapidSMS
-* Each *backend* is implemented as Django app with one or more URLs; the corresponding view extract the incoming message from the HTTP request and passes it to the router for handling
+* Each *backend* is implemented as Django app with one or more URLs; the corresponding view extracts the incoming message from the HTTP request and passes it to the router for handling
 * *Backend* views will be implemented using Django 1.3's "generic views":https://docs.djangoproject.com/en/dev/topics/class-based-views/
 * Each *gateway* will manifest its own URL that handles outgoing messages and queues them up for delivery to the modem (or whatever)
 * The *router* class will be configurable from the settings file, so it may be swapped out with a new implementation if desired.
