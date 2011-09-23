@@ -1,7 +1,9 @@
 This is a proposal to decouple/split up the RapidSMS route process in several key places and begin processing all SMSes in normal HTTP requests.  It also includes making it possible to swap the Router class that RapidSMS uses via a setting in the settings file.  It is still under construction so feel free to add additional resources or clarifications as you see fit.  Any major changes should be discussed on the mailing list before being made.
 
 h2. Related Discussion
+
 The following threads on the mailing contain some of the related discussion (feel free to add any not shown below).  The most recent thread appears first and contains the most up-to-date discussion of the issues: 
+
 * "pygsm-gateway - a better model for integrating non-HTTP backends with RapidSMS":http://groups.google.com/group/rapidsms/browse_thread/thread/a146763b79421efb
 * "PROPOSAL: make Message model core and re-org backends, router":http://groups.google.com/group/rapidsms/browse_thread/thread/86762d1b2fcb714f
 * "An alternative router -- rapidsms-threadless-router":http://groups.google.com/group/rapidsms/browse_thread/thread/b6059e8082fb2a0f
@@ -9,16 +11,19 @@ The following threads on the mailing contain some of the related discussion (fee
 * "Router Decoupling and HTTP Message Processing":http://groups.google.com/group/rapidsms/browse_thread/thread/18b053d468e699f3
 
 h2. Related Code
+
 * "github.com/nyaruka/rapidsms-httprouter":https://github.com/nyaruka/rapidsms-httprouter
 * "github.com/caktus/rapidsms-threadless-router":https://github.com/caktus/rapidsms-threadless-router
 * "github.com/caktus/pygsm-gateway":https://github.com/caktus/pygsm-gateway
 
 h2. Justification
+
 * The route process as it currently stands is complicated; it includes a number of threads and the ways in which they interact is not always intuitive
 * If the route process dies unexpectedly, all backends (and hence message processing) are brought offline
 * Automated testing is difficult and inefficient, because the router (and all its threads) needs to be started/stopped for each test
 
 h2. Proposal
+
 * Separate the grunt work of each backend into its own process and call it a *gateway*.  Kannel and pygsm-gateway are examples of *gateway* implementations
 * *Gateways* communicate to RapidSMS via HTTP; e.g., the *gateway* process polls for messages and posts them to the configured Django URL for that *gateway's* *backend*
 * Maintain official *gateways* in separate code repositories, but ship them with RapidSMS
@@ -31,5 +36,6 @@ h2. Proposal
 * During testing, outgoing messages are delivered to a test backend, much in the same way that mail is sent in Django currently (and can be intercepted/inspected from the test suite)
 
 h2. Issues/Questions
+
 * What to do with all the backends in rapidsms.backends (e.g., the email backend)?
 * Can any of the backends currently in core be eliminated during the refactor?
