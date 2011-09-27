@@ -15,3 +15,8 @@ The router is currently in active development <https://github.com/rapidsms/rapid
 
 ## Basic Idea ##
 Making a clean API for scheduling in rapidsms.contrib.scheduler, allow people to use different "engines" as dependent libraries (celery, APScheduler, etc.)
+
+## Related code ##
+* "APScheduler":http://packages.python.org/APScheduler/
+* "django-scheduler":http://github.com/dimagi/django-scheduler
+* "django-cron":https://github.com/reavis/django-cron
