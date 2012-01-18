@@ -18,7 +18,7 @@ Windows install tutorial, verified to work on Windows 7+Cygwin
 
 How to install RapidSMS to work with an existing Django project
 
-[[RapidSMS_XForms]]
+[[RapidSMS XForms]]
 Getting a base RapidSMS and XForms install working
 
 **Others**
