@@ -21,7 +21,7 @@ How to install RapidSMS to work with an existing Django project
 [[RapidSMS_XForms]]
 Getting a base RapidSMS and XForms install working
 
-[[ Others ]]
+**Others**
 
 http://roballen101.posterous.com/installing-rapidsms-from-scratch-oct-2010
 
