@@ -90,7 +90,7 @@ Issue tracker for RapidSMS code repositories: http://github.com/rapidsms/rapidsm
 
 http://github.com/rapidsms/rapidsms-core-dev
 
-### CoreRoadmap
+[[CoreRoadmap]]
 
 All commits to the core framework are automatically tested by Hudson: http://harmonia.caktusgroup.com/job/rapidsms
 
@@ -98,7 +98,7 @@ All commits to the core framework are automatically tested by Hudson: http://har
 
 http://github.com/rapidsms/rapidsms-contrib-apps-dev
 
-### ContribAppsRoadmap
+[[ContribAppsRoadmap]]
 
 ### Community Apps
 
