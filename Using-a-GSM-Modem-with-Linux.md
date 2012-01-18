@@ -36,7 +36,7 @@ We recommend you use gtkterm. To install it type:
 sudo apt-get install gtkterm
 ```
 Make sure you modem is plugged in and turned on then type gtkterm and tell it which port to find the mode on. For example for the USB to serial device:
-``
+```
 gtkterm --port /dev/ttyUSB0
 ```
 
