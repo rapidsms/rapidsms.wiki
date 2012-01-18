@@ -1,4 +1,3 @@
-
 Installing latest RapidSMS source for production
 ------------------------------------------------
 
