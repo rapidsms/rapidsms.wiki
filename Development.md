@@ -37,11 +37,11 @@ Phase two will culminate with an alpha release (e.g., 1.2.3a)
 The last third of a release is spent fixing bugs – no new features will be accepted during this time. We’ll release a beta release about halfway through (e.g., 1.2.3b), and an rc complete with string freeze (e.g., 1.2.3rc1)one week before the end of the schedule.
 
 **Merge procedures**
-### 1 - Submit your idea or suggestion to the RapidSMS mailing list for discussion (http://groups.google.com/group/rapidsms).
-### 2 - Prepare a patch of your fix or feature (along with unit tests and documentation).
-### 3a - For core framework code, a core committer will apply your patch unless anyone objects. If anyone objects, the objector must submit a suitable alternate solution in order to revert your patch, or offer a convincing argument up for a vote to the other core committers. (see extended guidelines below)
-### 3b - For contrib app code, fork the contrib-app repository, apply your patch, send a pull request, and email the list with a link to your fork, a description of your functionality to be added, changed, or fixed. If you do not include adequate unit tests and documentation, your patch will not be applied.
-### 3c - For community app code, fork the app repository, apply your patch, and send pull request to the app's maintainer.
+**1** - Submit your idea or suggestion to the RapidSMS mailing list for discussion (http://groups.google.com/group/rapidsms).
+**2** - Prepare a patch of your fix or feature (along with unit tests and documentation).
+**3a** - For core framework code, a core committer will apply your patch unless anyone objects. If anyone objects, the objector must submit a suitable alternate solution in order to revert your patch, or offer a convincing argument up for a vote to the other core committers. (see extended guidelines below)
+**3b** - For contrib app code, fork the contrib-app repository, apply your patch, send a pull request, and email the list with a link to your fork, a description of your functionality to be added, changed, or fixed. If you do not include adequate unit tests and documentation, your patch will not be applied.
+**3c** - For community app code, fork the app repository, apply your patch, and send pull request to the app's maintainer.
 
 The following are the guidelines for committing code to the rapidsms core framework repository
 
