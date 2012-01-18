@@ -6,7 +6,7 @@ If you are new to RapidSMS most likely you will want to develop Applications.
 
 ### Application (‘App’)
 
-Apps performs one or more of the following functions:
+[[Apps]] performs one or more of the following functions:
 
 Processes messages from the Router
 Extends the data-model
@@ -49,6 +49,6 @@ Handlers are shortcuts which make it easy to deal with well-known behaviour. For
 
 Currently we have:
 
-KeywordHandler (matches a keyword, exactly as given)
+[[KeywordHandler]] (matches a keyword, exactly as given)
 PatternHandler (matches a RegEx)
 Handlers can be found in lib/rapidsms/contrib/handlers
