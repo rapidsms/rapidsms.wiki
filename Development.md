@@ -119,7 +119,7 @@ Add the following two lines to the beginning of your files to automatically conf
 # vim: ai ts=4 sts=4 et sw=4 encoding=utf-8
 ```
 
-If you are using Eclipse for development, please read the EclipseConfiguration
+If you are using Eclipse for development, please read the [[EclipseConfiguration]]
 
 Use CapitalizedCase for class names, underscored_words for method names.
 
