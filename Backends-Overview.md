@@ -40,13 +40,13 @@ Backends That Ship with RapidSMS
 
 Backends that come with the new version of RapidSMS include:
 
-bucket backend
-email backend
-gsm backend
-irc backend
-smpp backend
-http backend
-kannel backend
+* bucket backend
+* email backend
+* gsm backend
+* irc backend
+* smpp backend
+* http backend
+* kannel backend
 
 Each of these is known to work with the new version of RapidSMS.
 
