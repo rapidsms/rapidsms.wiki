@@ -14,6 +14,6 @@ A brief overview describing the technical architecture of RapidSMS. What is an a
 
 A brief overview of backends and how to add them and remove them from RapidSMS
 
-[[How To RapidSMS Implementer's guide]]
+[How To RapidSMS Implementer's guide](http://drop.io/howtorapidsms)
 
 A guide for planning and implementing mobile services with RapidSMS. This is targetted towards project managers and field workers, not software developers.
