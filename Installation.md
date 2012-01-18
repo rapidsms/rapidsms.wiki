@@ -107,6 +107,7 @@ git clone git://github.com/rapidsms/rapidsms-community-apps-dev.git apps
 ```
 
 2 - patch your manage.py script to add your apps directory to your pythonpath, for example (http://gist.github.com/516020):
+
 ```python
   #!/usr/bin/env python
   # vim: ai ts=4 sts=4 et sw=4
