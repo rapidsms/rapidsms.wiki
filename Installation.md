@@ -1,5 +1,4 @@
-Installing latest RapidSMS source for production
-------------------------------------------------
+## Installing latest RapidSMS source for production
 
 These tutorials are for installing the current active development branch RapidSMS of the core: http://github.com/rapidsms/rapidsms-core-dev using [virtualenv](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
 
@@ -26,6 +25,18 @@ Getting a base RapidSMS and XForms install working
 
 http://roballen101.posterous.com/installing-rapidsms-from-scratch-oct-2010
 
+## Instructions for using an App that is not a contrib app in RapidSMS
+
+These tutorials are for the current active development branch RapidSMS of the core: http://github.com/rapidsms/rapidsms-core-dev
+
+If you have additional apps (other than those already added by the default configuration in settings.py):
+
+1 - clone or copy each of your apps' directories in your project directory alongside manage.py, settings.py, etc. For example:
+```
+cd myproject
+git clone git://github.com/myuser/my-rapidsms-app.git myapp
+git clone git://github.com/myfriend/herapp.git
+```
 This is some code:
 ```python
   def fooBar():
