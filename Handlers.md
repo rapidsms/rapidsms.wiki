@@ -28,18 +28,18 @@ An example of a scripted SMS conversations using this handler include:
 
 The help conversation:
 ```
-»  latrine
-«  Send LATRINE FULL or LATRINE EMPTY.
+» latrine
+« Send LATRINE FULL or LATRINE EMPTY.
 ```
 
 The conversation stating the latrine is empty:
 ```
-»  latrine empty
-«  That's great news.
+» latrine empty
+« That's great news.
 ```
 
 The conversation stating the latrine is full:
 ```
-»  latrine full
-«  Please empty the latrine.
+» latrine full
+« Please empty the latrine.
 ```
