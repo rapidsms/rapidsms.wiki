@@ -7,14 +7,15 @@ Using the built in command line dialer rasdial we created two batch scripts one 
 The connection batch script is called conn.bat and has the following line of code:
 ```
 rasdial Internet /phone:*99***1#
-[initiates dialer] [connection name] [/command]
 ```
+[initiates dialer] [connection name] [/command]
 
 The disconnect batch script is called discon.bat and has the following line of code:
 ```
 rasdial Internet /disconnect
-[initiates dialer] [connection name] [/command]
 ```
+[initiates dialer] [connection name] [/command]
+
 Later we integrated the commands directly in our Python script using
 ```
 os.popen
