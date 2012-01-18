@@ -31,12 +31,13 @@ These tutorials are for the current active development branch RapidSMS of the co
 
 If you have additional apps (other than those already added by the default configuration in settings.py):
 
-1. clone or copy each of your apps' directories in your project directory alongside manage.py, settings.py, etc. For example:
+1 - clone or copy each of your apps' directories in your project directory alongside manage.py, settings.py, etc. For example:
 ```
 cd myproject
 git clone git://github.com/myuser/my-rapidsms-app.git myapp
 git clone git://github.com/myfriend/herapp.git
 ```
+
 2 - edit settings.py and add your apps to the installed apps and add tabs for your apps, if applicable
 ```
 INSTALLED_APPS = [
@@ -76,9 +77,8 @@ INSTALLED_APPS = [
     "herapp",
 ]
 ```
-2.1 -
 
-I also needed to do the following (which may or may not be 'correct'):
+2.1 - I also needed to do the following (which may or may not be 'correct'):
 ```
 touch __init__.py
 ```
@@ -89,7 +89,7 @@ touch __init__.py
 ```
 (Note: Windows users might not see manage.py. You can use ./rapidsms instead.)
 
-Alternate instructions for using Apps that are not contrib apps in RapidSMS
+## Alternate instructions for using Apps that are not contrib apps in RapidSMS
 
 1a - create an 'apps' directory in your project directory alongside manage.py, settings.py, etc. Clone individual app repositories into your apps directory
 ```
