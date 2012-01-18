@@ -23,10 +23,10 @@
 
 <table>
 <tr><th>Manufacturer</th><th>Model</th><th>Tested By</th><th>Date</th><th>OS Version</th></tr>
-<tr><td>Sierra Wireless</td><td>Mercury</td><td>jwishnie</td><td>??</td><td>??</td><td>??</td></tr>
-<tr><td>Huawei</td><td>E220/E166</td><td>adammck</td><td>??</td><td>??</td><td>??</td></tr>
-<tr><td>Wavecom</td><td>WM02-G1800</td><td>??</td><td>??</td><td>??</td><td>??</td></tr>
-<tr><td>Samsung</td><td>gt s5233s</td><td>ousmane ndiaye</td><td>??</td><td>??</td><td>??</td></tr>
+<tr><td>Sierra Wireless</td><td>Mercury</td><td>jwishnie</td><td>??</td><td>??</td></tr>
+<tr><td>Huawei</td><td>E220/E166</td><td>adammck</td><td>??</td><td>??</td></tr>
+<tr><td>Wavecom</td><td>WM02-G1800</td><td>??</td><td>??</td><td>??</td></tr>
+<tr><td>Samsung</td><td>gt s5233s</td><td>ousmane ndiaye</td><td>??</td><td>??</td></tr>
 </table>
 
 ### Devices that work with Kannel, and will probably work with pyGSM
