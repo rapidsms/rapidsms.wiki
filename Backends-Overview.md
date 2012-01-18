@@ -7,7 +7,7 @@ Backends are configured in settings.py and when RapidSMS is installed there are 
 and an example GSM backend would look like this:
 ```
 "Zain": {
-    "ENGINE": "rapidsms.backends.gsm,
+    "ENGINE": "rapidsms.backends.gsm",
     "PORT": "/dev/ttyUSB1"
 },
 ```
