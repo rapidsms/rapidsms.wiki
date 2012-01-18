@@ -36,7 +36,8 @@ INSTALLED_BACKENDS = {
     }
 }
 ```
-Backends That Ship with RapidSMS
+
+### Backends That Ship with RapidSMS
 
 Backends that come with the new version of RapidSMS include:
 
