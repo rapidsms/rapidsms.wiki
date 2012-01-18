@@ -31,14 +31,14 @@ These tutorials are for the current active development branch RapidSMS of the co
 
 If you have additional apps (other than those already added by the default configuration in settings.py):
 
-### 1 - clone or copy each of your apps' directories in your project directory alongside manage.py, settings.py, etc. For example:
+#### 1 - clone or copy each of your apps' directories in your project directory alongside manage.py, settings.py, etc. For example:
 ```
 cd myproject
 git clone git://github.com/myuser/my-rapidsms-app.git myapp
 git clone git://github.com/myfriend/herapp.git
 ```
 
-### 2 - edit settings.py and add your apps to the installed apps and add tabs for your apps, if applicable
+#### 2 - edit settings.py and add your apps to the installed apps and add tabs for your apps, if applicable
 ```
 INSTALLED_APPS = [
 
@@ -78,12 +78,12 @@ INSTALLED_APPS = [
 ]
 ```
 
-### 2.1 - I also needed to do the following (which may or may not be 'correct'):
+#### 2.1 - I also needed to do the following (which may or may not be 'correct'):
 ```
 touch __init__.py
 ```
 
-### 3 - Then, in the root of your project directory, sync the database. You'll need to sync your database each time you add an app.
+#### 3 - Then, in the root of your project directory, sync the database. You'll need to sync your database each time you add an app.
 ```
 ./manage.py syncdb
 ```
@@ -91,7 +91,7 @@ touch __init__.py
 
 ## Alternate instructions for using Apps that are not contrib apps in RapidSMS
 
-### 1a - create an 'apps' directory in your project directory alongside manage.py, settings.py, etc. Clone individual app repositories into your apps directory
+#### 1a - create an 'apps' directory in your project directory alongside manage.py, settings.py, etc. Clone individual app repositories into your apps directory
 ```
 cd myproject
 mkdir apps
@@ -127,9 +127,9 @@ if __name__ == "__main__":
     execute_manager(settings)
 ```
 
-### 3 - edit settings.py and add desired apps to INSTALLED_APPS and add tabs, if desired, in RAPIDSMS_TABS
+#### 3 - edit settings.py and add desired apps to INSTALLED_APPS and add tabs, if desired, in RAPIDSMS_TABS
 
-### 4 - Then, in the root of your project directory, sync the database. You'll need to sync your database each time you add an app.
+#### 4 - Then, in the root of your project directory, sync the database. You'll need to sync your database each time you add an app.
 ```
 ./manage.py syncdb
 ```
