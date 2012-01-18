@@ -1,8 +1,8 @@
 ## Installing latest RapidSMS source for production
 
 ```python
-  def foo():
-    print "hello world"
+    def foo():
+      print "hello world"
 ```
 
 These tutorials are for installing the current active development branch RapidSMS of the core: http://github.com/rapidsms/rapidsms-core-dev using virtualenv (http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
