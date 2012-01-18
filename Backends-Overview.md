@@ -41,13 +41,13 @@ INSTALLED_BACKENDS = {
 
 Backends that come with the new version of RapidSMS include:
 
-* bucket backend
-* email backend
-* gsm backend
-* irc backend
-* smpp backend
-* http backend
-* kannel backend
+* [bucket backend](http://github.com/rapidsms/rapidsms/blob/master/lib/rapidsms/backends/bucket.py)
+* [email backend](http://github.com/rapidsms/rapidsms/blob/master/lib/rapidsms/backends/email.py)
+* [gsm backend](http://github.com/rapidsms/rapidsms/blob/master/lib/rapidsms/backends/gsm.py)
+* [irc backend](http://github.com/rapidsms/rapidsms/blob/master/lib/rapidsms/backends/irc.py)
+* [smpp backend](http://github.com/rapidsms/rapidsms/blob/master/lib/rapidsms/backends/smpp.py)
+* [http backend](http://github.com/rapidsms/rapidsms/blob/master/lib/rapidsms/backends/http.py)
+* [kannel backend](http://github.com/rapidsms/rapidsms/blob/master/lib/rapidsms/backends/kannel.py)
 
 Each of these is known to work with the new version of RapidSMS.
 
