@@ -45,12 +45,14 @@ A few code examples of simple RapidSMS concepts.
 
 How to get SMS into the real world (modems, gateways, etc.)
 
-[[RapidSMS Apps]]
+### RapidSMS Apps 
 
 One day soon, all usable RapidSMS apps will be found or linked to from the following repositories:
 
 http://github.com/rapidsms/rapidsms-contrib-apps-dev (optional apps, restricted committers)
+
 http://github.com/rapidsms/rapidsms-community-apps-dev (optional apps, open committers)
+
 http://github.com/nyaruka/rapidsms-xforms (interactive form builder)
 
 [[Differences with the new and old RapidSMS]]
