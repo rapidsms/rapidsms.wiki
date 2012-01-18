@@ -19,6 +19,7 @@ To implement an SMS service, you can take the following approaches:
 This can be as simple as tethering a mobile phone to a laptop. More commonly, you'll purchase a dedicated GSM modem (which has better performance than a regular mobile phone) and attach it to a server somewhere. In the modem you'll place a local GSM-enabled SIM card, run the application on your server, and you're done.
 
 **Pros:**
+
 * Easy and fast to setup
 
 **Cons:**
