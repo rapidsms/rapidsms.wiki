@@ -58,6 +58,6 @@ bucket backend is a good example of the most barebones backend you can write (th
 * Receive
 * Send
 
-``Receive``'s main job is to call ``self.router.incoming_message(msg)``, in order to dispatch any messages received from the outside world to the RapidSMS router.
+`Receive`'s main job is to call `self.router.incoming_message(msg)`, in order to dispatch any messages received from the outside world to the RapidSMS router.
 
 Send is called by the RapidSMS router in order to order to dispatch any messages received from the router to the outside world.
