@@ -37,6 +37,7 @@ Phase two will culminate with an alpha release (e.g., 1.2.3a)
 The last third of a release is spent fixing bugs – no new features will be accepted during this time. We’ll release a beta release about halfway through (e.g., 1.2.3b), and an rc complete with string freeze (e.g., 1.2.3rc1)one week before the end of the schedule.
 
 **Merge procedures**
+
 **1** - Submit your idea or suggestion to the RapidSMS mailing list for discussion (http://groups.google.com/group/rapidsms).
 
 **2** - Prepare a patch of your fix or feature (along with unit tests and documentation).
