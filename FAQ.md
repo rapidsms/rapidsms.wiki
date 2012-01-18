@@ -20,7 +20,7 @@ In your settings.py file, under the "INSTALLED_BACKENDS =" section, list the bac
 
 ### What if RapidSMS is not installed on the same system as the GSM device?
 
-One possible solution to this use case it to use the [[Kannel gateway]](http://kannel.org) on the machine which hosts the modem(s) and use the [[Kannel backend]](http://gist.github.com/214985) on the RapidSMS server.
+One possible solution to this use case it to use the [Kannel gateway](http://kannel.org) on the machine which hosts the modem(s) and use the [Kannel backend](http://gist.github.com/214985) on the RapidSMS server.
 
 ### Which modems are known to be compatible with RapidSMS?
 
