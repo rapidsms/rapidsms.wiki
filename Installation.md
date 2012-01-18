@@ -134,9 +134,3 @@ if __name__ == "__main__":
 ./manage.py syncdb
 ```
 (Note: Windows users might not see manage.py. You can use ./rapidsms instead.)
-
-This is some code:
-```python
-  def fooBar():
-    return False
-```
