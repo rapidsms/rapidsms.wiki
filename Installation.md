@@ -31,7 +31,7 @@ These tutorials are for the current active development branch RapidSMS of the co
 
 If you have additional apps (other than those already added by the default configuration in settings.py):
 
-1 - clone or copy each of your apps' directories in your project directory alongside manage.py, settings.py, etc. For example:
+1. clone or copy each of your apps' directories in your project directory alongside manage.py, settings.py, etc. For example:
 ```
 cd myproject
 git clone git://github.com/myuser/my-rapidsms-app.git myapp
