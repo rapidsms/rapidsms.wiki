@@ -7,3 +7,36 @@ Other high-level missing pieces which have been requested include: translation i
 ### Editing / Markup
 
 This wiki allows anyone to add content on RapidSMS. You too can edit any page, just log in (you may have to create an account first) then click on the 'edit page' link.
+
+## Offline Editing / Viewing
+
+Github allows you to view and edit this wiki offline.
+
+### Install Gollum
+
+You'll need to install GitHub's Gollum wiki software, along with the parser for for MarkDown.
+
+``` bash
+% sudo gem install gollum
+% sudo gem install rdiscount
+```
+
+### Pull down the wiki repo
+
+Github makes the Wiki available via git.  
+
+```bash
+% git clone git://github.com/rapidsms/rapidsms.wiki.git rapidsms-wiki
+```
+
+### Start the Server
+
+That's it, now you just need to start Gollum.  Change to the wiki directory and start it.
+
+```bash
+% cd rapidsms-wiki
+% gollum
+```
+Open a browser and go to `http://localhost:4567` to view the Wiki.
+
+Note that any changes you make running locally can then be submitted back. (this update was done using that very method)
