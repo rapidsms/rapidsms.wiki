@@ -2,15 +2,9 @@
 
 Before setting up your SMS service, consider a few questions:
 
-Do you have technical staff and just want to try out an SMS service on a trial basis? Or do you want something robust from the start?
-
-This will determine whether you begin your exploration with a tethered phone/GSM modem or start looking immediately at SMS gateways.
-
-Do you need to offer your service via a) a shortcode, or b) is a regular phone number sufficient? If you want a shortcode, which mobile operators do you need to support? Do you need or expect your service to expand to multiple countries?
-
-Acquiring a shortcode is a time-consuming process, which needs to be persued individually with each operator in each country.
-
-If a longcode is sufficient, do you need to minimize cost to your end users? This determines whether you need to support a local number or whether you can work with international SMS gateways and international numbers.
+* Do you have technical staff and just want to try out an SMS service on a trial basis? Or do you want something robust from the start? This will determine whether you begin your exploration with a tethered phone/GSM modem or start looking immediately at SMS gateways.
+* Do you need to offer your service via a) a shortcode, or b) is a regular phone number sufficient? If you want a shortcode, which mobile operators do you need to support? Do you need or expect your service to expand to multiple countries? Acquiring a shortcode is a time-consuming process, which needs to be persued individually with each operator in each country.
+* If a longcode is sufficient, do you need to minimize cost to your end users? This determines whether you need to support a local number or whether you can work with international SMS gateways and international numbers.
 
 To implement an SMS service, you can take the following approaches:
 
