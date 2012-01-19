@@ -1,4 +1,4 @@
-## RapidSMS Applications
+# RapidSMS Applications
 
 Creating new SMS functionality can be done in a few simple steps:
 
