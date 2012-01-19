@@ -21,6 +21,18 @@ You'll need to install GitHub's Gollum wiki software, along with the parser for 
 % sudo gem install rdiscount
 ```
 
+***
+**Note** _in order to run gollum, you'll need to install ruby on your machine. This comes easy with UNIX based machines. You can also use [RVM](http://beginrescueend.com/rvm/install/) (Ruby's equivalent to virtualenv in Python)._
+
+_For ubuntu, installing Ruby is easy:_
+
+``` bash
+% sudo apt-get install ruby
+```
+
+***
+
+
 ### Pull down the wiki repo
 
 Github makes the Wiki available via git.  You can click the ``Git Access`` link above for other git option links.
