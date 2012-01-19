@@ -28,7 +28,7 @@ First things first, we need to set up a space to work in. You should use a virtu
 
 Now we need to install the packages into our virtual environment. We'll be using Django 1.3, RapidSMS and RapidSMS-XForms:
 
-```
+```bash
 (env) % pip install rapidsms-xforms
 ```
 
@@ -36,7 +36,7 @@ Now we need to install the packages into our virtual environment. We'll be using
 
 Now we need to create our RapidSMS/Django project. RapidSMS has some specific settings required in its settings.py, so we use its admin command to start our project:
 
-```
+```bash
 (env) % rapidsms-admin.py startproject project
 ```
 
