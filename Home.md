@@ -1,4 +1,4 @@
-## RapidSMS Wiki
+# RapidSMS Wiki
 
 RapidSMS is a free and open-source framework for dynamic data collection, logistics coordination and communication, leveraging basic short message service (SMS) mobile phone technology. It is written in Python and uses Django.
 
