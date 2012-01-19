@@ -2,11 +2,11 @@
 
 This is a brief tutorial on getting RapidSMS and XForms running out of the box. This was written on August 12th, 2011, so it is possible some things may have changed since then. If so, please track down the issues and update this document.
 
-## Why XForms?
+### Why XForms?
 
 Many projects can satisfy their entire needs by using this application. It provides a simple interface for defining structured incoming messages. It has been used on multiple projects across the world and is fairly well tested. In short, it gives you a point and click interface to creating data collection systems using SMS.
 
-## Pre-requisites
+### Pre-requisites
 
 It is assumed you already have Python, pip and virtualenv installed on your system. This tutorial assumes using a terminal application either on OS X or Linux.
 
@@ -16,7 +16,7 @@ It is assumed you already have Python, pip and virtualenv installed on your syst
 
 First things first, we need to set up a space to work in. You should use a virtual environment to manage your Python dependencies, so we'll do that as well:
 
-```
+```bash
 % cd
 % mkdir rapidsms
 % cd rapidsms
@@ -28,7 +28,7 @@ First things first, we need to set up a space to work in. You should use a virtu
 
 Now we need to install the packages into our virtual environment. We'll be using Django 1.3, RapidSMS and RapidSMS-XForms:
 
-```
+```bash
 (env) % pip install rapidsms-xforms
 ```
 
@@ -36,7 +36,7 @@ Now we need to install the packages into our virtual environment. We'll be using
 
 Now we need to create our RapidSMS/Django project. RapidSMS has some specific settings required in its settings.py, so we use its admin command to start our project:
 
-```
+```bash
 (env) % rapidsms-admin.py startproject project
 ```
 
@@ -101,7 +101,7 @@ In two separate windows, start the RapidSMS router and server. Remember to activ
 
 First start your router:
 
-```
+```bash
 % cd
 % cd rapidsms
 % source env/bin/activate
@@ -111,7 +111,7 @@ First start your router:
 
 Keep this window running, then start your server in a new terminal:
 
-```
+```bash
 % cd
 % cd rapidsms
 % source env/bin/activate
