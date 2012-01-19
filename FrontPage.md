@@ -12,20 +12,7 @@ Google Group: http://groups.google.com/group/rapidsms
 
 Youtube Channel: http://www.youtube.com/user/rapidsmsdev
 
-RapidSMS IRC Channel archives: http://irc.rapidsms.org
-
-(#RapidSMS also accessible via browser at http://webchat.freenode.net/)
-
-## PLEASE NOTE:
-
-The old rapidsms codebase (aka tusker) that has been living in http://github.com/rapidsms/rapidsms HAS BEEN MOVED to http://github.com/rapidsms/rapidsms-legacy -- if your clone or fork is still in use, you should update your repository's remote/origin
-
-A COMBINED repository of the contents* of http://github.com/rapidsms/rapidsms-core-dev and http://github.com/rapidsms/rapidsms-contrib-apps-dev HAS REPLACED the old codebase in http://github.com/rapidsms/rapidsms
-'search' and 'training' apps that were in http://github.com/rapidsms/rapidsms-contrib-apps-dev HAVE BEEN REMOVED and are now submodules of http://github.com/rapidsms/rapidsms-community-apps-dev
-http://github.com/rapidsms/rapidsms-core-dev and http://github.com/rapidsms/rapidsms-contrib-apps-dev WILL REMAIN UNCHANGED until the 1.0 release but should now be considered DEPRECATED.
-
-pypi package will now install from http://github.com/rapidsms/rapidsms
-most documentation on this site DOES NOT REFLECT THESE CHANGES
+RapidSMS IRC Channel archives: http://irc.rapidsms.org (#RapidSMS also accessible via browser at http://webchat.freenode.net/)
 
 ## Destinations
 
