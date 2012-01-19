@@ -94,7 +94,9 @@ If using mysql or postgres, make a new database with the name you set in the loc
 #### Sync the db
 cd into the project root/rapidsms directory
 
-```> python manage.py syncdb```
+```
+> python manage.py syncdb
+```
 
 The syncdb will make all the tables and also bootstrap some initial configuration which includes some default users for some multiple site configuration.
 
