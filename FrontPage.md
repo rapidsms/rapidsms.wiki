@@ -57,7 +57,7 @@ http://github.com/nyaruka/rapidsms-xforms (interactive form builder)
 
 [[Differences with the new and old RapidSMS]]
 
-Here is a short explanation of a few of the new things that RapidSMS has for those who are used to the old RapidSMS and [[http://www.reverselookupcell.org/|Reverse Cell Phone Lookup]]. Also includes instructions for porting your apps to work with the latest version RapidSMS.
+Here is a short explanation of a few of the new things that RapidSMS has for those who are used to the old RapidSMS and [http://www.reverselookupcell.org/](Reverse Cell Phone Lookup). Also includes instructions for porting your apps to work with the latest version RapidSMS.
 
 [[Deployment]]
 
