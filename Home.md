@@ -17,7 +17,7 @@ RapidSMS IRC Channel archives: http://irc.rapidsms.org (#RapidSMS also accessibl
 ## Destinations
 
 * [[Installation]]
-** How to install RapidSMS on your computer and how to get started with community-contributed apps or developing your own.
+ * How to install RapidSMS on your computer and how to get started with community-contributed apps or developing your own.
 * [[Rapid SMS Explained]] - Various pages providing overviews, repository structures, and the technical architecture of RapidSMS. Think of this as a "RapidSMS for Dummies" type of section. A good place to peruse and learn concepts and vocabulary before digging into the code.
 * [[RapidSMS Examples]] - A few code examples of simple RapidSMS concepts.
 * [[Sending and Receiving SMS]] - How to get SMS into the real world (modems, gateways, etc.)
