@@ -2,11 +2,11 @@
 
 This is a brief tutorial on getting RapidSMS and XForms running out of the box. This was written on August 12th, 2011, so it is possible some things may have changed since then. If so, please track down the issues and update this document.
 
-## Why XForms?
+### Why XForms?
 
 Many projects can satisfy their entire needs by using this application. It provides a simple interface for defining structured incoming messages. It has been used on multiple projects across the world and is fairly well tested. In short, it gives you a point and click interface to creating data collection systems using SMS.
 
-## Pre-requisites
+### Pre-requisites
 
 It is assumed you already have Python, pip and virtualenv installed on your system. This tutorial assumes using a terminal application either on OS X or Linux.
 
