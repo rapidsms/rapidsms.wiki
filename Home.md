@@ -46,22 +46,12 @@ http://github.com/nyaruka/rapidsms-xforms (interactive form builder)
 
 [[PyCharm License]] - How to get RapidSMS's open source license for PyCharm, JetBrains Python/Django IDE.
 
-[[i18n]]
+[[i18n]] - Internationalization
 
-Internationalization
+[[Testing]] - Writing and running tests
 
-[[Testing]]
+[[Editing]] - Find out how you can edit this wiki and what markup it uses
 
-Writing and running tests
+[[TutorialVideos]] - Tips on recording RapidSMS tutorial videos in Linux
 
-[[Editing]]
-
-Find out how you can edit this wiki and what markup it uses
-
-[[TutorialVideos]]
-
-Tips on recording RapidSMS tutorial videos in Linux
-
-[[InDevelopment]]
-
-A list of other repositories, all works in progress, of new apps for RapidSMS
+[[InDevelopment]] - A list of other repositories, all works in progress, of new apps for RapidSMS
