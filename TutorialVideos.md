@@ -1,4 +1,4 @@
-### How to Make RapidSMS Tutorial Videos
+# How to Make RapidSMS Tutorial Videos
 
 This "how to" is for Linux users, primarily Ubuntu users. It will work in 10.4, Karmic Koala. The goal is to be able to record your screen and voice, transcode it into a format that youtube understands and then upload your video to youtube.
 
