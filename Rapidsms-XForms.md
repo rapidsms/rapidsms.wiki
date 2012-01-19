@@ -101,7 +101,7 @@ In two separate windows, start the RapidSMS router and server. Remember to activ
 
 First start your router:
 
-```
+```bash
 % cd
 % cd rapidsms
 % source env/bin/activate
@@ -111,7 +111,7 @@ First start your router:
 
 Keep this window running, then start your server in a new terminal:
 
-```
+```bash
 % cd
 % cd rapidsms
 % source env/bin/activate
