@@ -32,19 +32,9 @@ A few code examples of simple RapidSMS concepts.
 
 How to get SMS into the real world (modems, gateways, etc.)
 
-### RapidSMS Apps 
-
-One day soon, all usable RapidSMS apps will be found or linked to from the following repositories:
-
-http://github.com/rapidsms/rapidsms-contrib-apps-dev (optional apps, restricted committers)
-
-http://github.com/rapidsms/rapidsms-community-apps-dev (optional apps, open committers)
-
-http://github.com/nyaruka/rapidsms-xforms (interactive form builder)
-
 [[Differences with the new and old RapidSMS]]
 
-Here is a short explanation of a few of the new things that RapidSMS has for those who are used to the old RapidSMS and [http://www.reverselookupcell.org/](Reverse Cell Phone Lookup). Also includes instructions for porting your apps to work with the latest version RapidSMS.
+Here is a short explanation of a few of the new things that RapidSMS has for those who are used to the old RapidSMS. Also includes instructions for porting your apps to work with the latest version RapidSMS.
 
 [[Deployment]]
 
@@ -57,6 +47,16 @@ A FAQ containing Frequently Asked Questions
 [[Development]]
 
 How to get involved and contribute to RapidSMS
+
+### RapidSMS Apps 
+
+One day soon, all usable RapidSMS apps will be found or linked to from the following repositories:
+
+http://github.com/rapidsms/rapidsms-contrib-apps-dev (optional apps, restricted committers)
+
+http://github.com/rapidsms/rapidsms-community-apps-dev (optional apps, open committers)
+
+http://github.com/nyaruka/rapidsms-xforms (interactive form builder)
 
 ### Misc
 
