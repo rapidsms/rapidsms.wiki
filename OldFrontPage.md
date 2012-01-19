@@ -1,8 +1,8 @@
-h1. The RapidSMS Community Mission
+## The RapidSMS Community Mission
 
 What is the mission of the RapidSMS community? What problems do you solve for whom? The steering committee will write this.
 
-h1. What is RapidSMS?
+## What is RapidSMS?
 
 What is the product we are making to move towards our mission? The architecture lead, release manager, and feature champions will write this. The architecture lead will be the benevolent dictator on this item.
 
@@ -14,11 +14,11 @@ Here are our relevant community links:
 "Our Google Group":http://groups.google.com/group/rapidsms
 "Our Youtube Channel":http://www.youtube.com/user/rapidsmsdev
 
-h1. How does RapidSMS work?
+## How does RapidSMS work?
 
 !http://mobilehacking.org/images/6/64/RapidSMSarchitecture.png!
 
-h1. What's the current status of development?
+## What's the current status of development?
 
 This section will be fleshed in and owned by the release manager.
 
