@@ -1,26 +1,16 @@
-## Installing latest RapidSMS source for production
+# Installing latest RapidSMS source for production
 
 These tutorials are for installing the current active development branch RapidSMS of the core: http://github.com/rapidsms/rapidsms-core-dev using [virtualenv](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
 
-[[DebianBased]]
+[[DebianBased]] - This the fastest and easiest way to get RapidSMS up and running and should work for Ubuntu, Debian, Mint and more.
 
-This the fastest and easiest way to get RapidSMS up and running and should work for Ubuntu, Debian, Mint and more.
+[[InstallingOnMacOSX]] - This is for installing a production setup on Mac OS X using the Terminal.
 
-[[InstallingOnMacOSX]]
+[[Windows]] - Windows install tutorial, verified to work on Windows 7+Cygwin
 
-This is for installing a production setup on Mac OS X using the Terminal.
+[[ExistingDjango]] - How to install RapidSMS to work with an existing Django project
 
-[[Windows]]
-
-Windows install tutorial, verified to work on Windows 7+Cygwin
-
-[[ExistingDjango]]
-
-How to install RapidSMS to work with an existing Django project
-
-[[RapidSMS XForms]]
-
-Getting a base RapidSMS and XForms install working
+[[RapidSMS XForms]] - Getting a base RapidSMS and XForms install working
 
 **Others**
 
