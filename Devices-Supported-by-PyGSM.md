@@ -1,4 +1,4 @@
-### Devices Supported by PyGSM
+# Devices Supported by PyGSM
 
 <table>
 <tr><th>Manufacturer</th><th>Model</th><th>Tested By</th><th>Date</th><th>OS Version</th></tr>
