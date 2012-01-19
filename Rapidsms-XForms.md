@@ -16,7 +16,7 @@ It is assumed you already have Python, pip and virtualenv installed on your syst
 
 First things first, we need to set up a space to work in. You should use a virtual environment to manage your Python dependencies, so we'll do that as well:
 
-```
+```bash
 % cd
 % mkdir rapidsms
 % cd rapidsms
