@@ -92,4 +92,4 @@ TODO
 
 ### What is the License for RapidSMS?
 
-RapidSMS is licensed under BSD. See details about the RapidSMS License.
+RapidSMS is licensed under BSD. See more about the RapidSMS [[License]].
