@@ -71,7 +71,7 @@ A FAQ containing Frequently Asked Questions
 
 How to get involved and contribute to RapidSMS
 
-[[Misc]]
+### Misc
 
 [[PyCharm License]]
 
