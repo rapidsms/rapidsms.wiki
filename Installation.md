@@ -14,7 +14,7 @@ These tutorials are for installing the current active development branch RapidSM
 
 **Others**
 
-http://roballen101.posterous.com/installing-rapidsms-from-scratch-oct-2010
+* http://roballen101.posterous.com/installing-rapidsms-from-scratch-oct-2010
 
 ## Instructions for using an App that is not a contrib app in RapidSMS
 
