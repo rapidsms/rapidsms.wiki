@@ -16,16 +16,14 @@ RapidSMS IRC Channel archives: http://irc.rapidsms.org (#RapidSMS also accessibl
 
 ## Destinations
 
-[[Installation]]
-
-* How to install RapidSMS on your computer and how to get started with community-contributed apps or developing your own.
-* [[Rapid SMS Explained]] - Various pages providing overviews, repository structures, and the technical architecture of RapidSMS. Think of this as a "RapidSMS for Dummies" type of section. A good place to peruse and learn concepts and vocabulary before digging into the code.
-* [[RapidSMS Examples]] - A few code examples of simple RapidSMS concepts.
-* [[Sending and Receiving SMS]] - How to get SMS into the real world (modems, gateways, etc.)
-* [[Differences with the new and old RapidSMS]] - Here is a short explanation of a few of the new things that RapidSMS has for those who are used to the old RapidSMS. Also includes instructions for porting your apps to work with the latest version RapidSMS.
-* [[Deployment]] - Tips and tricks for when you're ready to shove RapidSMS into the real world
-* [[FAQ]] - A FAQ containing Frequently Asked Questions
-* [[Development]] - How to get involved and contribute to RapidSMS
+[[Installation]] - How to install RapidSMS on your computer and how to get started with community-contributed apps or developing your own.
+[[Rapid SMS Explained]] - Various pages providing overviews, repository structures, and the technical architecture of RapidSMS. Think of this as a "RapidSMS for Dummies" type of section. A good place to peruse and learn concepts and vocabulary before digging into the code.
+[[RapidSMS Examples]] - A few code examples of simple RapidSMS concepts.
+[[Sending and Receiving SMS]] - How to get SMS into the real world (modems, gateways, etc.)
+[[Differences with the new and old RapidSMS]] - Here is a short explanation of a few of the new things that RapidSMS has for those who are used to the old RapidSMS. Also includes instructions for porting your apps to work with the latest version RapidSMS.
+[[Deployment]] - Tips and tricks for when you're ready to shove RapidSMS into the real world
+[[FAQ]] - A FAQ containing Frequently Asked Questions
+[[Development]] - How to get involved and contribute to RapidSMS
 
 ### RapidSMS Apps 
 
