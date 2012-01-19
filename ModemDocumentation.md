@@ -1,3 +1,7 @@
+# Modem Documentation
+
+Following are some resources for making RapidSMS and PyGSM work with GSM modems.
+
 [[Using A GSM Modem With Linux]] - Very brief guide on how to find and talk to the modem on a Ubuntu Linux OS.
 
 [[ModemConfigs]] - Tips on setting up various GSM Modems
