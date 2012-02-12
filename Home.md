@@ -9,7 +9,7 @@ What is the product we are making to move towards our mission? The architecture 
 Here are our relevant community links:
 
 "Our Website":http://www.rapidsms.org/
-"Our Documentation":http://docs.rapidsms.org/
+"Our Documentation": http://rapidsms.readthedocs.org
 "Our Code":http://github.com/rapidsms/rapidsms
 "Our Google Group":http://groups.google.com/group/rapidsms
 "Our Youtube Channel":http://www.youtube.com/user/rapidsmsdev
