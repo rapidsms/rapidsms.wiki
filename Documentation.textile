@@ -1,5 +1,5 @@
 1) RapidSMS will have a separate documentation website: rapidsms.readthedocs.org.
-2) docs.rapidsms.org will be build using sphinx in a similar manner to the django documentation.
+2) rapidsms.readthedocs.org will be build using sphinx in a similar manner to the django documentation.
 3) All apps in the app folder require their own documentation.
 4) All patches require documenation.
 5) Patches and apps without documenation should be submited with a needs_doc label.
