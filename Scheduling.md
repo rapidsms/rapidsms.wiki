@@ -8,8 +8,11 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
 * [Outbound Scheduling](http://groups.google.com/group/rapidsms/t/98fc6189d302dade)
 * [Router Decoupling](https://github.com/rapidsms/rapidsms/wiki/Router-decoupling-and-HTTP-message-processing)
 
-## Basic Idea ##
-Making a clean API for scheduling in rapidsms.contrib.scheduler, allow people to use different "engines" as dependent libraries (celery, APScheduler, etc.)
+## Proposal ##
+* Create an abstract scheduling API in ``rapidsms.contrib.scheduler``
+* Allow use of different scheduling engines. Possibly including:
+    * [APScheduler](http://packages.python.org/APScheduler/)
+    * [Celery](http://docs.celeryproject.org/en/latest/userguide/periodic-tasks.html)
 
 ## Related code ##
 * "APScheduler":http://packages.python.org/APScheduler/
