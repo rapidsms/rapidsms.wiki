@@ -7,6 +7,8 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
 * [Proposal: replace contrib.scheduler with django-scheduler and use celery for polling backends](https://groups.google.com/forum/?fromgroups=#!topic/rapidsms/KUGoVAsx5ew)
 * [Outbound Scheduling](http://groups.google.com/group/rapidsms/t/98fc6189d302dade)
 * [Router Decoupling](https://github.com/rapidsms/rapidsms/wiki/Router-decoupling-and-HTTP-message-processing)
+* [MoTech's Schedule Tracking](http://motechsuite.org/modules/schedule-tracking.html)
+* [MoTech's Message Campaign](http://motechsuite.org/modules/message-campaign.html)
 
 ## Proposal ##
 * Create an abstract scheduling API in ``rapidsms.contrib.scheduler``
@@ -15,8 +17,8 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
     * [Celery](http://docs.celeryproject.org/en/latest/userguide/periodic-tasks.html)
 
 ## Related code ##
-* "APScheduler":http://packages.python.org/APScheduler/
-* "django-scheduler":http://github.com/dimagi/django-scheduler
-* "django-cron":https://github.com/reavis/django-cron
-* "rq-scheduler":https://github.com/ui/rq-scheduler
-* "miyamoto":https://github.com/progrium/miyamoto
+* [APScheduler](http://packages.python.org/APScheduler/)
+* [django-scheduler](http://github.com/dimagi/django-scheduler)
+* [django-cron](https://github.com/reavis/django-cron)
+* [rq-scheduler](https://github.com/ui/rq-scheduler)
+* [miyamoto](https://github.com/progrium/miyamoto)
