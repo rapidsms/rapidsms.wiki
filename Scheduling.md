@@ -1,10 +1,10 @@
 # Scheduling Engine #
 
-The router is currently in active development <https://github.com/rapidsms/rapidsms/wiki/Router-decoupling-and-HTTP-message-processing>.  If/when the runrouter process is deprecated, there will need to be a new method for asynchronous tasking, referred to in the following a few Google group posts:
+The router is currently in [active development](https://github.com/rapidsms/rapidsms/tree/feature/new-routing).  When the ``runrouter`` process is removed, there will need to be a new method for asynchronous schedling.
 
 ## Main Thread ##
 
-"Outbound Scheduling":http://groups.google.com/group/rapidsms/t/98fc6189d302dade
+* [Outbound Scheduling](http://groups.google.com/group/rapidsms/t/98fc6189d302dade)
 
 ## Related reading ##
 * "pygsm-gateway - a better model for integrating non-HTTP backends with RapidSMS":http://groups.google.com/group/rapidsms/browse_thread/thread/a146763b79421efb
