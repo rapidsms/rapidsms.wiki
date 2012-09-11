@@ -12,7 +12,7 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
 
 ## Proposal and Ideas ##
 * Create an abstract scheduling API in ``rapidsms.contrib.scheduler``
-* Build a front-end UI to edit and manage schedules
+* Build a front-end web UI for users to edit and manage schedules
 * Allow use of different scheduling engines. Possibly including:
     * [APScheduler](http://packages.python.org/APScheduler/)
     * [Celery](http://docs.celeryproject.org/en/latest/userguide/periodic-tasks.html)
