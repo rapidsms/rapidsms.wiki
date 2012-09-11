@@ -2,16 +2,11 @@
 
 The router is currently in [active development](https://github.com/rapidsms/rapidsms/tree/feature/new-routing).  When the ``runrouter`` process is removed, there will need to be a new method for asynchronous schedling.
 
-## Main Thread ##
+## Related Reading ##
 
+* [Proposal: replace contrib.scheduler with django-scheduler and use celery for polling backends](https://groups.google.com/forum/?fromgroups=#!topic/rapidsms/KUGoVAsx5ew)
 * [Outbound Scheduling](http://groups.google.com/group/rapidsms/t/98fc6189d302dade)
-
-## Related reading ##
-* "pygsm-gateway - a better model for integrating non-HTTP backends with RapidSMS":http://groups.google.com/group/rapidsms/browse_thread/thread/a146763b79421efb
-* "PROPOSAL: make Message model core and re-org backends, router":http://groups.google.com/group/rapidsms/browse_thread/thread/86762d1b2fcb714f
-* "An alternative router -- rapidsms-threadless-router":http://groups.google.com/group/rapidsms/browse_thread/thread/b6059e8082fb2a0f
-* "Router vs HttpRouter":http://groups.google.com/group/rapidsms/browse_thread/thread/93102552025597ae
-* "Router Decoupling and HTTP Message Processing":http://groups.google.com/group/rapidsms/browse_thread/thread/18b053d468e699f3
+* [Router Decoupling](https://github.com/rapidsms/rapidsms/wiki/Router-decoupling-and-HTTP-message-processing)
 
 ## Basic Idea ##
 Making a clean API for scheduling in rapidsms.contrib.scheduler, allow people to use different "engines" as dependent libraries (celery, APScheduler, etc.)
