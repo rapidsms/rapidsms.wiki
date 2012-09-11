@@ -15,3 +15,5 @@ Making a clean API for scheduling in rapidsms.contrib.scheduler, allow people to
 * "APScheduler":http://packages.python.org/APScheduler/
 * "django-scheduler":http://github.com/dimagi/django-scheduler
 * "django-cron":https://github.com/reavis/django-cron
+* "rq-scheduler":https://github.com/ui/rq-scheduler
+* "miyamoto":https://github.com/progrium/miyamoto
