@@ -23,3 +23,4 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
 * [django-cron](https://github.com/reavis/django-cron)
 * [rq-scheduler](https://github.com/ui/rq-scheduler)
 * [miyamoto](https://github.com/progrium/miyamoto)
+* [aremind](https://github.com/dimagi/aremind)
