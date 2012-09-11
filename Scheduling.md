@@ -10,8 +10,9 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
 * [MoTech's Schedule Tracking](http://motechsuite.org/modules/schedule-tracking.html)
 * [MoTech's Message Campaign](http://motechsuite.org/modules/message-campaign.html)
 
-## Proposal ##
+## Proposal and Ideas ##
 * Create an abstract scheduling API in ``rapidsms.contrib.scheduler``
+* Build a front-end UI to edit and manage schedules
 * Allow use of different scheduling engines. Possibly including:
     * [APScheduler](http://packages.python.org/APScheduler/)
     * [Celery](http://docs.celeryproject.org/en/latest/userguide/periodic-tasks.html)
