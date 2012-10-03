@@ -26,8 +26,8 @@ send("hello", identity="12223334444", backend_name="example-backend")
 How should ``send_bulk`` function?
 
 ```python
-from rapidsms.router import send
-send("hello", identities=["12223334444", "98887776666"], backend_name="example-backend")
+from rapidsms.router import send_bulk
+send_bulk("hello", identities=["12223334444", "98887776666"], backend_name="example-backend")
 ```
 
 ### @HandlesBulk(True|False) decorator
