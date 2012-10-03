@@ -10,6 +10,10 @@ Many backends support the ability to send the same message in bulk to a list of 
 
 ## Design Proposals
 
+* Add ``send_bulk``, alongside ``send``, to the ``rapidsms.router.api`` messaging API
+* Add ``send`` to ``rapidsms.backends.BackendBase`` to raise a ``NotImplementedError`` by default. Child classes must override this function.
+* Add ``send_bulk`` to ``rapidsms.backends.BackendBase`` that calls ``send`` with each iterable. Child classes can override this function if they support a bulk messaging API.
+
 ### @HandlesBulk(True|False) decorator
 
 One solution would be to decorate the send() and outgoing() methods of BaseRouter and AppBase, respectively.  If the argument is False, the decorator unpacks the list and calls the decorated function for each member of the list.  If True, the decorator could potentially wrap individual identities in an list, or just chain directly to the function with the arguments unchanged.
