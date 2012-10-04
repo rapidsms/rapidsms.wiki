@@ -30,6 +30,11 @@ from rapidsms.router import send_bulk
 send_bulk("hello", identities=["12223334444", "98887776666"], backend_name="example-backend")
 ```
 
-### @HandlesBulk(True|False) decorator
+## Ongoing Questions
 
-One solution would be to decorate the send() and outgoing() methods of BaseRouter and AppBase, respectively.  If the argument is False, the decorator unpacks the list and calls the decorated function for each member of the list.  If True, the decorator could potentially wrap individual identities in an list, or just chain directly to the function with the arguments unchanged.
+### AppBase design
+* Will AppBase similarly have ``outgoing_bulk`` and ``outgoing`` methods?
+
+### Message design
+* Will outgoing message objects (and models) now have multiple recipients, or will an overarching object/model tie them together in the case of a bulk message?
+
