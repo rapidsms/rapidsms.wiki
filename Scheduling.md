@@ -17,7 +17,7 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
 * Allow use of different scheduling engines. Possibly including:
     * [APScheduler](http://packages.python.org/APScheduler/)
     * [Celery](http://docs.celeryproject.org/en/latest/userguide/periodic-tasks.html)
-* Provide management command to manually invoke heartbeat so that ``rapidsms.contrib.scheduler`` could be used with ``cron``.
+* Provide a management command to manually invoke heartbeat so that ``rapidsms.contrib.scheduler`` could be used with ``cron``.
 * Split scheduling backends into apps:
     * ``rapidsms.contrib.scheduler.celery`` - contains ``tasks.py``
     * ``rapidsms.contrib.scheduler.ap``
