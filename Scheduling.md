@@ -12,7 +12,7 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
 
 ## Proposal and Ideas ##
 * Create an abstract scheduling API in ``rapidsms.contrib.scheduler``.
-* Use [django-scheduler](http://github.com/dimagi/django-scheduler) as a starting point.
+* Use [django-scheduler](http://github.com/dimagi/django-scheduler) as a starting point to refactor ``rapidsms.contrib.scheduler``.
 * Encapsulate all scheduling logic within ``rapidsms.contrib.scheduler`` and rely on a "heartbeat" to invoke tasks, so cron, Celery, etc., can all be used to run the heartbeat.
 * Allow use of different scheduling engines. Possibly including:
     * [APScheduler](http://packages.python.org/APScheduler/)
