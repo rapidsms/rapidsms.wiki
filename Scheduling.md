@@ -23,6 +23,12 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
     * ``rapidsms.contrib.scheduler.ap``
 * Build a front-end web UI for users to edit and manage schedules
 
+## Questions ##
+
+* Will the proposed functionality provide enough flexibility to run on the majority of app-based hosting providers (heroku, etc.)?
+* Should we expose the scheduling heartbeat through a URL endpoint?
+* Would it be more flexible (and cleaner?) to use [Django signals](https://docs.djangoproject.com/en/dev/topics/signals/) rather than hard-coded Python paths for schedules?
+
 ## Related code ##
 * [APScheduler](http://packages.python.org/APScheduler/)
 * [django-scheduler](http://github.com/dimagi/django-scheduler)
