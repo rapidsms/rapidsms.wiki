@@ -11,14 +11,16 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
 * [MoTech's Message Campaign](http://motechsuite.org/modules/message-campaign.html)
 
 ## Proposal and Ideas ##
+* Create an abstract scheduling API in ``rapidsms.contrib.scheduler``.
+* Use [django-scheduler](http://github.com/dimagi/django-scheduler) as a starting point.
+* Encapsulate all scheduling logic within ``rapidsms.contrib.scheduler`` and rely on a "heartbeat" to invoke tasks, so cron, Celery, etc., can all be used to run the heartbeat.
 * Allow use of different scheduling engines. Possibly including:
     * [APScheduler](http://packages.python.org/APScheduler/)
     * [Celery](http://docs.celeryproject.org/en/latest/userguide/periodic-tasks.html)
-* Create an abstract scheduling API in ``rapidsms.contrib.scheduler``
-    * Provide management command to manually invoke heartbeat so that ``rapidsms.contrib.scheduler`` could be used with ``cron``.
-    * Split scheduling backends into apps:
-        * ``rapidsms.contrib.scheduler.celery`` - contains ``tasks.py``
-        * ``rapidsms.contrib.scheduler.ap``
+* Provide management command to manually invoke heartbeat so that ``rapidsms.contrib.scheduler`` could be used with ``cron``.
+* Split scheduling backends into apps:
+    * ``rapidsms.contrib.scheduler.celery`` - contains ``tasks.py``
+    * ``rapidsms.contrib.scheduler.ap``
 * Build a front-end web UI for users to edit and manage schedules
 
 ## Related code ##
