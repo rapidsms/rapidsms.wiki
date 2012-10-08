@@ -1,1 +1,1 @@
-This information has been migrated to the RapidSMS "documentation": http://rapidsms.readthedocs.org/.
+This information has been migrated to the RapidSMS "documentation":http://rapidsms.readthedocs.org/.
