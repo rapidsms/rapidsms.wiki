@@ -1,17 +1,1 @@
-* All code should be styled according to "PEP 8":http://www.python.org/dev/peps/pep-0008/
-** Indent each level four spaces. Be sure to use spaces, and not tabs.
-*** Add the following two lines to the beginning of your files to automatically configure many text editors (VI, Emacs) to do this automatically: <pre>#!/usr/bin/env python
-@# vim: ai ts=4 sts=4 et sw=4 encoding=utf-8@</pre>
-*** If you are using Eclipse for development, please read the [[Eclipse Configuration]].
-** Use CapitalizedCase for class names, underscored_words for method names.
-** Name a yourapp's templatetags 'yourapp-tags'. Other templatetags (not specific to an app) should not have the -tags suffix (e.g., 'pagination' instead of 'pagination-tags').
-** Code using os.path must be Windows and *NIX friendly (e.g., check for a file using os.path.join('contrib','apps') instead of 'contrib/apps').
-** Be sure every class and method has docstrings.
-** All code must work in Python 2.5 and above.
-* All merges to the main RapidSMS trunk must include the following:
-** Documentation
-** Unit tests, if the merge adds or changes functionality in the core
-* API classes and methods should be marked as such.
-** (How?)
-** The names and arguments to API methods must not be changed within a major version.
-** Additional arguments may be added to API methods within a major version *if* a default is provided.
+This information has been migrated to the RapidSMS "documentation": http://rapidsms.readthedocs.org/.
