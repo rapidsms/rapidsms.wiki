@@ -13,6 +13,7 @@ Many backends support the ability to send the same message in bulk to a list of 
 * Add ``send_bulk``, alongside ``send``, to the ``rapidsms.router.api`` messaging API
 * Add ``send`` to ``rapidsms.backends.BackendBase`` to raise a ``NotImplementedError`` by default. Child classes must override this function.
 * Add ``send_bulk`` to ``rapidsms.backends.BackendBase`` that calls ``send`` with each iterable. Child classes can override this function if they support a bulk messaging API.
+* Allow ``send`` and ``send_bulk`` to be called with a list of connections as well as identities.
 
 ### send_bulk
 
