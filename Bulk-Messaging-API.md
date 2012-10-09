@@ -40,4 +40,4 @@ send_bulk("hello", identities=["12223334444", "98887776666"], backend_name="exam
 * Will outgoing message objects (and models) now have multiple recipients, or will an overarching object/model tie them together in the case of a bulk message?
 
 ### Backend example
-* Considering an example of a real backend implementation might be useful. Can someone stub out ``send_bulk`` for the Kannel backend?
+* Considering an example of a real backend implementation might be useful. Can someone stub out ``send_bulk`` for the Kannel backend here?
