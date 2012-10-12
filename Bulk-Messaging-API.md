@@ -8,6 +8,10 @@ The current routing process requires that each outgoing message be processed ind
 
 Many backends support the ability to send the same message in bulk to a list of recipients, and the idea is to leverage this functionality.
 
+## Use Cases
+
+* Broadcast to a group of 1 million users from a Django view.
+
 ## Design Proposals
 
 * Add ``send_bulk``, alongside ``send``, to the ``rapidsms.router.api`` messaging API
