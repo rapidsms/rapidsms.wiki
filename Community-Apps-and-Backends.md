@@ -11,7 +11,7 @@
     <tr>
     <tr>
         <td>[rapidsms-xforms](https://github.com/nyaruka/rapidsms-xforms)</td>
-        <td>Yes</td>
+        <td>[Yes](http://pypi.python.org/pypi/rapidsms-xforms)</td>
         <td>Yes</td>
         <td>Yes</td>
         <td>Yes</td>
@@ -38,4 +38,3 @@
 
 
 ## Community Backends
-
