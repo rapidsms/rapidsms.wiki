@@ -1,3 +1,5 @@
+Related discussion: https://groups.google.com/forum/#!searchin/rapidsms/locations/rapidsms/oBQiDFNmKAc/bIRl5hPk9dEJ
+
 The locations models reside within rapidsms.contrib.locations (https://github.com/rapidsms/rapidsms/tree/master/lib/rapidsms/contrib/locations). They are designed using the ExtensibleModel class (see [[ExtensibleModels]] for more information), and therefore are necessarily sparse to allow for the variety of uses that projects will require to represent locations. The rapidsms.contrib.locations module makes certain assumptions about these uses, and rapidsms.contrib.locations.nested provides additional features for an alternate set of requirements and assumptions. For more information about which configuration is appropriate, see Choosing Locations below.
 
 ## Locations model field reference
