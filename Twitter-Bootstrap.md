@@ -16,3 +16,4 @@ Twitter Bootstrap provides a lot of useful base functionality (layouts, grids, r
 
 * Should ``djtables`` be replaced with another library?
 * Twitter Bootstrap uses [LESS](http://twitter.github.com/bootstrap/extend.html) to simplify CSS management. Should we use LESS in RapidSMS to allow easier extension of styles?
+* Is now an appropriate time to add a "skinnable" feature to the rapidsms contrib UIs, such that a different 'layout' template can be specified in settings.py?
