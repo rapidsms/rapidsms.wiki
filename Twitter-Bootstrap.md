@@ -8,6 +8,7 @@ Twitter Bootstrap provides a lot of useful base functionality (layouts, grids, r
 
 * Update all core/contrib templates to use base bootstrap css classes
 * Move all core templates under ``templates/rapidsms`` to preserve namespace
+* Create a base template that uses RapidSMS colors and look and feel
 * Remove ``RAPIDSMS_TABS`` and use an inclusion template (e.g. "rapidsms/_nav_bar.html") to allow per-project customization of navigation items. Supply default ``_nav_bar.html`` template in rapidsms-project-template.
 * Remove ``djtables``, since it's not actively maintained anymore. Replace with normal HTML markup.
 
