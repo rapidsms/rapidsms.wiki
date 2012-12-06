@@ -1,6 +1,6 @@
 This document proposes to use [Twitter Bootstrap](http://twitter.github.com/bootstrap/index.html) as a base framework for RapidSMS core and contrib templates.
 
-# Reasoning
+# Motivation
 
 Twitter Bootstrap provides a lot of useful base functionality (layouts, grids, responsive, buttons, icons, etc.). Adopting it in RapidSMS core will provide a better foundation for building apps without needing to write a lot of custom CSS. This will also help set a common theme across apps.
 
