@@ -21,6 +21,7 @@ Many backends support the ability to send the same message in bulk to a list of 
 * Add ``send`` to ``rapidsms.backends.BackendBase`` to raise a ``NotImplementedError`` by default. Child classes must override this function.
 * Update ``Backend.send`` to always expect multiple connections. Change signature to accept ``text`` and ``identities``.
 * Update ``BaseRouter`` to inspect outbound message connections, group by backend, and call ``backend.send`` for each one.
+* Update ``CeleryRouter`` to outbound sending tasks by backend.
 
 ### API example
 
