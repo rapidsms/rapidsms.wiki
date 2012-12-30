@@ -21,7 +21,7 @@ Many backends support the ability to send the same message in bulk to a list of 
 * Add ``send`` to ``rapidsms.backends.BackendBase`` to raise a ``NotImplementedError`` by default. Child classes must override this function.
 * Update ``Backend.send`` to always expect multiple connections. Change signature to accept ``text`` and ``identities``.
 
-### API Example
+### API example
 
 ```python
 from rapidsms.router import send
