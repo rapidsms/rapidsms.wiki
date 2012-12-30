@@ -37,7 +37,7 @@ send("hello!", Connection.objects.filter(...))
 
 ## Backend support
 
-Assume multiple identities by default.
+Assume multiple identities by default. Here's an example using Kannel's support for multiple recipients ([send-sms](http://kannel.org/download/kannel-userguide-snapshot/userguide.html#AEN4981))
 
 ```python
 class KannelBackend(BackendBase):
@@ -67,23 +67,3 @@ class KannelBackend(BackendBase):
 
 ### Message design
 * Will outgoing message objects (and models) now have multiple recipients, or will an overarching object/model tie them together in the case of a bulk message?
-
-### Backend example
-* Considering an example of a real backend implementation might be useful. Can someone stub out ``send_bulk`` for the Kannel backend here?
-
-[Kannel `send-sms` API](http://kannel.org/download/kannel-userguide-snapshot/userguide.html#AEN4974)
-
-Example implementation:
-
-```python
-  from urllib import quote_plus
-  from urllib2 import urlopen
-
-  # assume kannel_url is pre-loaded with static params such as username, password, smsc, etc.
-  # see API documentation at kannel.org
-  kannel_url = 'http://localhost:1234/send-sms?username=user&password=pass&from=1234&smsc=mtn'
-
-  def send_bulk(identities_list, text):
-      self.kannel_url += "&to=" + "+".join(identities_list) + "&text=" + quote_plus(text)
-      response = urlopen(url, timeout=15)
-```
