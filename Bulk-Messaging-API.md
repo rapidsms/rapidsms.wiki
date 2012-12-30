@@ -14,18 +14,22 @@ Many backends support the ability to send the same message in bulk to a list of 
 
 ## Design Proposals
 
-* Add ``send_bulk``, alongside ``send``, to the ``rapidsms.router.api`` messaging API
+* Update ``send`` to pass multiple connections (within a message object) to the Router. [Send](http://rapidsms.readthedocs.org/en/latest/topics/router/messaging.html#sending-messages) already supports multiple connections.
 * Add ``send`` to ``rapidsms.backends.BackendBase`` to raise a ``NotImplementedError`` by default. Child classes must override this function.
-* Add ``send_bulk`` to ``rapidsms.backends.BackendBase`` that calls ``send`` with each iterable. Child classes can override this function if they support a bulk messaging API.
-* Allow ``send`` and ``send_bulk`` to be called with a list of connections as well as identities.
+* Update ``Backend.send`` to always expect multiple connections. Change signature to accept ``text`` and ``identities``.
 
-### send_bulk
+### API
 
-Possible ``send`` and ``send_bulk`` implementations:
 ```python
-from rapidsms.router import send, send_bulk
-send("hello", identity="12223334444", backend_name="example-backend")
-send_bulk("hello", identities=["12223334444", "98887776666"], backend_name="example-backend")
+from rapidsms.router import send
+from rapidsms.models import Connection
+
+# single connection (already supported)
+send("hello!", connection)
+# multiple connections (already supported, but calls send_outgoing() for each connection)
+send("hello!", [connection1, connection2])
+# QuerySet connections
+send("hello!", Connection.objects.filter(...))
 ```
 
 ## Ongoing Questions
