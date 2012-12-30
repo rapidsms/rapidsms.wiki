@@ -37,7 +37,7 @@ send("hello!", Connection.objects.filter(...))
 
 ## Backend support
 
-Assume multiple identities by default. Here's an example using Kannel's support for multiple recipients ([send-sms](http://kannel.org/download/kannel-userguide-snapshot/userguide.html#AEN4981))
+Assume multiple identities by default. Here's an example using Kannel's support for multiple recipients ([send-sms](http://kannel.org/download/kannel-userguide-snapshot/userguide.html#AEN4981)).
 
 ```python
 class KannelBackend(BackendBase):
