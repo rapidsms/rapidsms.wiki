@@ -37,6 +37,28 @@ send("hello!", [connection1, connection2])
 send("hello!", Connection.objects.filter(...))
 ```
 
+### Router changes
+
+Since ``BaseMessage.connections`` may include multiple backends, we need to group identities and send, respectively.
+
+```python
+class BaseRouter(object):
+
+    def send_outgoing(self, msg):
+        """Process message through outgoing phases and pass to backend(s)."""
+        self.info("Outgoing: %s" % msg)
+        continue_sending = self.process_outgoing_phases(msg)
+        if continue_sending:
+            self.send_to_backend(msg)
+
+    def send_to_backend(self, msg):
+        """Pass processed message to backend(s)."""
+        grouped_identities = self.group_outgoing_identities(msg)
+        for backend_name, identities in grouped_identities.iteritems():
+            backend = self.backends[backend_name]
+            backend.send(text=msg.text, identities=identities)
+```
+
 ### Backend support
 
 Assume multiple identities by default. Here's an example using Kannel's support for multiple recipients ([send-sms](http://kannel.org/download/kannel-userguide-snapshot/userguide.html#AEN4981)).
