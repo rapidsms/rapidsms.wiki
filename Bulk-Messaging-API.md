@@ -38,7 +38,7 @@ send("hello!", Connection.objects.filter(...))
 ## Implications
 
 * **Translation support** at the message level is no longer a simple relationship. ``BaseMessage.connections`` can contain any number of Contact-specific languages. I suggest we remove all translation-specific functionality from the Message classes.
-* ``OutgoingMessage.sent`` should be removed, since ``BaseMessage.connections`` may use different backends.
+* **OutgoingMessage.sent** should be removed, since ``BaseMessage.connections`` may use different backends.
 
 ## Ongoing Questions
 
