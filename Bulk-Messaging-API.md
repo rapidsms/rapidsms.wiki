@@ -21,7 +21,7 @@ Many backends support the ability to send the same message in bulk to a list of 
 * Add ``send`` to ``rapidsms.backends.BackendBase`` to raise a ``NotImplementedError`` by default. Child classes must override this function.
 * Update ``Backend.send`` to always expect multiple connections. Change signature to accept ``text`` and ``identities``.
 
-### API
+### API Example
 
 ```python
 from rapidsms.router import send
@@ -33,6 +33,26 @@ send("hello!", connection)
 send("hello!", [connection1, connection2])
 # QuerySet connections (new feature)
 send("hello!", Connection.objects.filter(...))
+```
+
+## Backend support
+
+Assume multiple identities by default.
+
+```python
+class KannelBackend(BackendBase):
+
+    def prepare_message(self, text, identities):
+        """Prepare URL query string with message context."""
+        query = {}
+        query['to'] = ' '.join(identities)
+        query['text'] = text
+        return query
+
+    def send(self, text, identities):
+        """Open request to Kannel instance."""
+        self.info('Sending message: %s' % text)
+        url_args = self.prepare_message(text, identities)
 ```
 
 ## Implications
