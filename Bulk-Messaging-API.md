@@ -20,6 +20,7 @@ Many backends support the ability to send the same message in bulk to a list of 
 * Update ``send`` to pass multiple connections (within a message object) to the Router. [Send](http://rapidsms.readthedocs.org/en/latest/topics/router/messaging.html#sending-messages) already supports multiple connections, so the API will not change.
 * Add ``send`` to ``rapidsms.backends.BackendBase`` to raise a ``NotImplementedError`` by default. Child classes must override this function.
 * Update ``Backend.send`` to always expect multiple connections. Change signature to accept ``text`` and ``identities``.
+* Update ``BaseRouter`` to inspect outbound message connections, group by backend, and call ``backend.send`` for each one.
 
 ### API example
 
