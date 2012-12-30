@@ -24,11 +24,11 @@ Many backends support the ability to send the same message in bulk to a list of 
 from rapidsms.router import send
 from rapidsms.models import Connection
 
-# single connection (already supported)
+# single connection (already in v0.10.0)
 send("hello!", connection)
-# multiple connections (already supported, but calls send_outgoing() for each connection)
+# multiple connections (already in v0.10.0, but calls send_outgoing() for each connection)
 send("hello!", [connection1, connection2])
-# QuerySet connections
+# QuerySet connections (new feature)
 send("hello!", Connection.objects.filter(...))
 ```
 
