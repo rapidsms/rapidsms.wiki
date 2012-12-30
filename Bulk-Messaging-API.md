@@ -1,3 +1,5 @@
+Please see the Bulk Messaging API [pull request](https://github.com/rapidsms/rapidsms/pull/239) for implementation details.
+
 ## Background
 
 The current routing process requires that each outgoing message be processed individually.  This means, for every message:
