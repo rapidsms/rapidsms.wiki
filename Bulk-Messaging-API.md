@@ -37,6 +37,19 @@ send("hello!", [connection1, connection2])
 send("hello!", Connection.objects.filter(...))
 ```
 
+### Message changes
+
+Message objects can now contain many ``connections``, rather than just a single ``connection``.
+
+```python
+class MessageBase(object):
+    """Basic message representation with text and connection(s)."""
+
+    def __init__(self, connections, text, fields=None):
+        self.connections = connections
+        self.text = text
+```
+
 ### Router changes
 
 Since ``BaseMessage.connections`` may include multiple backends, we need to group identities and send, respectively.
