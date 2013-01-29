@@ -23,6 +23,14 @@ The router is currently in [active development](https://github.com/rapidsms/rapi
     * ``rapidsms.contrib.scheduler.ap``
 * Build a front-end web UI for users to edit and manage schedules
 
+## Alternate Proposal: Just use Celery ##
+
+* Rather than trying to provide a wrapper around other schedulers, just assume [Celery](http://docs.celeryproject.org/en/latest/userguide/periodic-tasks.html) for simplicity.
+* Celery is widely used. It's reliable and has most of the features sites need.
+* The CeleryRouter (``rapidsms.router.celery``) already uses Celery.
+* Celery can be a little hard to get started with. We can add some documentation for getting started with Celery.
+* [django-celery](http://pypi.python.org/pypi/django-celery) supports using a Django database to schedule periodic tasks, which allows using the Django admin to configure them.
+
 ## Questions ##
 
 * Will the proposed functionality provide enough flexibility to run on the majority of app-based hosting providers (heroku, etc.)?
