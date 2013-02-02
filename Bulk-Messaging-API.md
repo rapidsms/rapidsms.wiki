@@ -97,6 +97,13 @@ class KannelBackend(BackendBase):
 * **Translation support** at the message level is no longer a simple relationship. ``BaseMessage.connections`` can contain any number of Contact-specific languages. I suggest we remove all translation-specific functionality from the Message classes.
 * **OutgoingMessage.sent** should be removed, since ``BaseMessage.connections`` may use different backends.
 
+## DatabaseRouter
+
+A ``DatabaseRouter`` is useful for the following reasons:
+
+* All messages are stored in the database, providing easy access to store, update, and track message status.
+* Sending status can be monitored, which is useful when sending bulk messages.
+
 ## Ongoing Questions
 
 ### AppBase design
