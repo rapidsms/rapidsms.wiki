@@ -83,3 +83,5 @@ In another shell (make sure to activate the same virtualenv), start the celery w
 workon rapidsms_test_project
 python manage.py celeryd -lDEBUG
 ```
+
+Now all messaging will be handled asynchronously via Celery and ``DatabaseRouter``. 
