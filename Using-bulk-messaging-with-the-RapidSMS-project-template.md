@@ -11,6 +11,12 @@ pip install Django>=1.4
 django-admin.py startproject --template=https://github.com/rapidsms/rapidsms-project-template/zipball/master --extension=py,rst rapidsms_test_project
 ```
 
+Move into your new project directory:
+
+```
+cd rapidsms_test_project
+```
+
 Add ``django-celery`` and the RapidSMS bulk messaging branch to the requirements file:
 
 ```
