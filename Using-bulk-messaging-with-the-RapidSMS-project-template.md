@@ -53,7 +53,10 @@ index 7c80870..460e0ce 100644
 +
  INSTALLED_BACKENDS = {
      "message_tester": {
-         "ENGINE": "rapidsms.contrib.httptester.backend",
+-        "ENGINE": "rapidsms.contrib.httptester.backend",
++        "ENGINE": "rapidsms.contrib.httptester.backend.HttpTesterCacheBackend",
+     },
+ }
 ```
 
 Run ``syncdb`` to create the database:
