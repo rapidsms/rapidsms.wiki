@@ -13,7 +13,7 @@ Personas
 The RapidSMS deployment guidelines are for developers.
 
 * **Django developer.** This covers both skilled RapidSMS developers and developers who are new to RapidSMS, but already familiar with Django. The motivation behind a lot of recent core changes was to make RapidSMS follow Django community best practices. After all, RapidSMS is just Django with some extras. These have deployed at least one Django project and are interested in the idiosyncrasies of RapidSMS deployments.
-* **Experienced Developer.** Someone who is familiar with programming concepts, but is new to web programming, Python/Django, and RapidSMS. They can get RapidSMS running without much difficulty, but would like some advice on how to properly deploy their project.
+* **Developer.** Someone who is familiar with programming concepts, but is new to web programming, Python/Django, and RapidSMS. They can get RapidSMS running without much difficulty, but would like some advice on how to properly deploy their project.
 
 Goals
 -----
