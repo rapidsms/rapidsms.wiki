@@ -21,6 +21,25 @@ RapidSMS is somewhat unique in that it frequently is deployed to bare metal hard
 * **Virtual Machine.** Managing servers on AWS, Linode, Rackspace, etc., to local, in-country virtualized environments.
 * **PAAS.** Less customization, but easier to setup and requires less dev ops. Heroku, DotCloud, etc.
 
+Template Objectives
+-------------------
+
+Templates will be a collection of guidelines and instructions that developers can follow to deploy RapidSMS. They will be presented as examples and not as the only way to deploy your project. They will all follow a common format and can be duplicated in the future by the community to add additional guides.
+
+Best Practices
+**************
+
+All templates should consider the following best practices (adjust as needed):
+
+* Configuration and server setup
+    * Use of a real database, not SQLite: PostgreSQL/MySQL. RapidSMS now uses `South <http://south.readthedocs.org/en/latest/databaseapi.html#database-specific-issues>`_, which recommends PostgreSQL as it supports all features.
+    * Celery with workers and ``celerybeat`` to handle scheduling. [Using Redis or RabbitMQ]
+    * Serving of static media outside of the WSGI stack. [Nginx or Amazon S3]
+    * Use of the ``DatabaseRouter`` with Celery
+    * Django logging configuration
+* Deployment
+    * Basic instructions on how to update code on your production environment. No editing of files directly on the server.
+
 Goals
 -----
 
@@ -30,3 +49,5 @@ We've compiled a short list of `goals <http://en.wikipedia.org/wiki/SMART_criter
 * Create ``feature/deployment`` branch to store notes and write docs for deployment by April 5.
 * Research 2 popular PAAS options and document findings by April 9. Include links to PAAS-specific documentation regarding Django deployment.
 * Research 2 popular server provisioning tools and document findings by April 12. Include links to tool-specific documentation regarding Django deployment.
+* Provide template/instructions for 1 PAAS option using the ``DatabaseRouter``.
+* Release v0.14 by May 1.
