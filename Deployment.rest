@@ -17,3 +17,12 @@ The RapidSMS deployment guidelines are for developers only, not casual users.
 
 Goals
 -----
+
+We've compiled a short list of `goals <http://en.wikipedia.org/wiki/SMART_criteria#Terms_behind_the_letters>`_ below. These are a work in progress and will be updated as needed.
+
+* Create Deployment wiki page outlining objectives and goals. This will also serve as the location to record and consolidate ideas presented on the mailing list.
+* Create ``feature/deployment`` branch to store notes and write docs for deployment by April 5.
+* Research 2 popular PAAS options and document findings by April 9.
+    * Include links to PAAS-specific documentation regarding Django deployment.
+* Research 2 popular server provisioning tools and document findings by April 12.
+    * Include links to tool-specific documentation regarding Django deployment.
