@@ -10,12 +10,12 @@ Objectives
 Personas
 --------
 
-The RapidSMS deployment guidelines are for developers only, not casual users.
+The RapidSMS deployment guidelines are for developers only, not casual users. We will be targeting the following types of developers:
 
 * **Django developer.** This covers both skilled RapidSMS developers and developers who are new to RapidSMS, but already familiar with Django. The motivation behind a lot of recent core changes was to make RapidSMS follow Django community best practices. After all, RapidSMS is just Django with some extras. These have deployed at least one Django project and are interested in the idiosyncrasies of RapidSMS deployments.
 * **Developer.** Someone who is familiar with programming concepts, but is new to web programming, Python/Django, and RapidSMS. They can get RapidSMS running without much difficulty, but would like some advice on how to properly deploy their project.
 
-RapidSMS is somewhat unique in that it frequently is deployed to bare metal hardware in country. However, many sites have been deployed to the cloud. These are the common areas:
+RapidSMS is somewhat unique in that it frequently is deployed to bare metal hardware in country. However, many sites have been deployed to the cloud. We will be targeting the following set of hosting options:
 
 * **Physical server.** Anything from a laptop running in the ministry of health to a COLO server in a data center. Typically connected to a GSM modem or over SMPP to a carrier.
 * **Virtual Machine.** Managing servers on AWS, Linode, Rackspace, etc., to local, in-country virtualized environments.
