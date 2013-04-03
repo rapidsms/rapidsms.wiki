@@ -37,6 +37,7 @@ All templates should consider the following best practices (adjust as needed):
     * Serving of static media outside of the WSGI stack. [Nginx or Amazon S3]
     * Use of the ``DatabaseRouter`` with Celery
     * Django logging configuration
+    * Don't store passwords/secure keys in your repository.
 * Deployment
     * Basic instructions on how to update code on your production environment. No editing of files directly on the server.
 
