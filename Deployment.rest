@@ -19,7 +19,7 @@ RapidSMS is somewhat unique in that it frequently is deployed to bare metal hard
 
 * **Physical server.** Anything from a laptop running in the ministry of health to a COLO server in a data center. Typically connected to a GSM modem or over SMPP to a carrier.
 * **Virtual Machine.** Managing servers on AWS, Linode, Rackspace, etc., to local, in-country virtualized environments.
-* **PAAS.** Less customization, but easier to setup and requires less dev ops.
+* **PAAS.** Less customization, but easier to setup and requires less dev ops. Heroku, DotCloud, etc.
 
 Goals
 -----
