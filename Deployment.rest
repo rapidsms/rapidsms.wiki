@@ -21,6 +21,8 @@ RapidSMS is somewhat unique in that it frequently is deployed to bare metal hard
 * **Virtual Machine.** Managing servers on AWS, Linode, Rackspace, etc., to local, in-country virtualized environments.
 * **PAAS.** Less customization, but easier to setup and requires less dev ops. Heroku, DotCloud, etc.
 
+We might also point out that **shared hosting** accounts typically do not provide support for long-running worker processes that Celery requires, so are not suitable for many RapidSMS deploys.
+
 Template Objectives
 -------------------
 
