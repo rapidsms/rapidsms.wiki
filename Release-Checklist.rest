@@ -65,7 +65,10 @@ Take these steps to release the new version:
 
 * Verify that Travis tests have passed for the pushed master
 
-* Push the new version to PyPI.  (INSERT INSTRUCTIONS HERE)
+* Push the new version to PyPI.  (INSERT INSTRUCTIONS HERE)  General instructions for uploading packages to PyPI are here: http://docs.python.org/3/distutils/packageindex.html
+If you don't have permission to update the ``rapidsms`` package on PyPI, send your PyPI userid to (WHO) and ask to be granted authorization for the package.
+
+* WHAT ABOUT READ THE DOCS?
 
 * Email the release announcement to rapidsms@googlegroups.com and rapidsms-dev@googlegroups.com
 
