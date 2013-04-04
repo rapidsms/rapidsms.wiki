@@ -94,7 +94,7 @@ Here's a template that can be used for release announcements::
 * Verify that Travis tests have passed for the pushed master
 
 * Push the new version to PyPI.  (INSERT INSTRUCTIONS HERE)  General instructions for uploading packages to PyPI are here: http://docs.python.org/3/distutils/packageindex.html
-If you don't have permission to update the ``rapidsms`` package on PyPI, send your PyPI userid to (WHO) and ask to be granted authorization for the package.
+If you don't have permission to update the ``rapidsms`` package on PyPI, send your PyPI userid to (WHO?) and ask to be granted authorization for the package.
 
 .. code-block:: bash
 
@@ -102,6 +102,7 @@ If you don't have permission to update the ``rapidsms`` package on PyPI, send yo
 
 
 * WHAT ABOUT READ THE DOCS?
+ * if you're not a maintainer for rapidsms on RTD, send your RTD userid to (WHO?) and ask for authorization
  * add new release to the tags that RTD should build
 
 * Email the release announcement to rapidsms@googlegroups.com and rapidsms-dev@googlegroups.com
