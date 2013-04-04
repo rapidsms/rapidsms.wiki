@@ -1,0 +1,81 @@
+RapidSMS Release Checklist
+==========================
+This is a checklist for releasing a new version of RapidSMS.
+
+FIXME: once we've got this fleshed out and more stable, move it from the wiki to the documentation.
+
+Git branches
+------------
+
+RapidSMS uses the `Git Flow <http://nvie.com/posts/a-successful-git-branching-model/>`_ process for development. The two branches of concern at release time are:
+
+* master - always has the most recently released code
+* develop - contains the code under development for the next release
+
+So technically, what makes a new release is merging ``develop`` to ``master``.  Of course, we don't want to do that until we're ready.
+
+Release checks
+--------------
+
+All the following checks should be verified before continuing:
+
+* Version number in ``rapidsms/__init__.py`` updated
+* `Next` version number in ``rapidsms/docs/conf.py`` updated
+* New release labeled as current in ``rapidsms/docs/releases`` in ``index.rst``, ``this-release.rst``, and ``roadmap.rst``
+* All git issues for this release's milestone have been resolved.  (closed or moved to another milestone)
+* All tests pass against the ``develop`` branch.  Look for a passing build on `Travis <https://travis-ci.org/rapidsms/rapidsms/>`_ of the tip commit on the ``develop`` branch.
+
+Release steps
+-------------
+
+Take these steps to release the new version:
+
+* Make a fresh clone of the repo:
+
+.. code-block:: bash
+
+    git clone xxxxxxxxxxxxx
+    cd rapidsms
+
+* Checkout master:
+
+.. code-block:: bash
+
+    git checkout master
+
+* Merge develop into master:
+
+.. code-block:: bash
+
+    git merge develop
+
+* Run the tests locally. (This assumes you have tox on your path. Create a new virtualenv and install it if needed.) The tests must pass before proceeding.
+
+.. code-block:: bash
+
+    tox
+    
+* Push the merged master branch to github:
+
+.. code-block:: bash
+
+    git push origin master
+
+* While Travis is testing the pushed branch, compose a release announcement.  (INSERT TEMPLATE HERE. INCLUDE THE NEW VERSION, major features and changes, links to github, instructions for install/download, link to readthedocs, kudos to anyone who contributed significantly to the release, and what else?...)
+
+* Verify that Travis tests have passed for the pushed master
+
+* Push the new version to PyPI.  (INSERT INSTRUCTIONS HERE)
+
+* Email the release announcement to rapidsms@googlegroups.com and rapidsms-dev@googlegroups.com
+
+Start Next Release
+------------------
+
+Back on the ``develop`` branch, we can now start on the next release:
+
+* Update the version in ``rapidsms/__init__.py`` and the next version in ``rapidsms/docs/conf.py``
+* Start a new releasenotes document in ``rapidsms/docs/release``. Be sure to label it at the top as under development.
+* Update ``rapidsms/docs/release/index.rst`` to mark the next release as under development.
+
+Now we can start merging features intended for the next release. Review `Git Flow <http://nvie.com/posts/a-successful-git-branching-model/>`_ for more about how to use git branches while developing.
