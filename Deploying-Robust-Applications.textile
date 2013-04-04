@@ -1,1 +1,1 @@
-http://docs.rapidsms.org/Deployment
+http://rapidsms.readthedocs.org/en/latest/topics/deployment.html
