@@ -1,1 +1,1 @@
-(Moving into the doc, will have link shortly)
+Moved to the doc, currently a `pull request <https://github.com/rapidsms/rapidsms/pull/359>`_
