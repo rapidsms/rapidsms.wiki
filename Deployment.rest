@@ -23,6 +23,8 @@ RapidSMS is somewhat unique in that it frequently is deployed to bare metal hard
 
 We might also point out that **shared hosting** accounts typically do not provide support for long-running worker processes that Celery requires, so are not suitable for many RapidSMS deploys.
 
+Should we discuss the tradeoff between cost and time spent on maintenance?
+
 Template Objectives
 -------------------
 
@@ -41,6 +43,8 @@ All templates should consider the following best practices (adjust as needed):
     * Use of the ``DatabaseRouter`` with Celery
     * Django logging configuration
     * Don't store passwords/secure keys in your repository.
+* Provisioning
+    * Pros and cons of using a provisioning tool
 * Deployment
     * Basic instructions on how to update code on your production environment. No editing of files directly on the server.  (Fabric for physical server or VM, or whatever your PAAS calls for?)
 
