@@ -76,15 +76,8 @@ Deliverables
     * ``settings.py`` hierarchy
     * etc..
 
-Template Objectives
--------------------
-
-Templates will be a collection of guidelines and instructions that developers can follow to deploy RapidSMS. They will be presented as examples and not as the only way to deploy your project. They will all follow a common format and can be duplicated in the future by the community to add additional guides.
-
 A Good Basic Setup
 ******************
-
-All templates should consider the following best practices (adjust as needed):
 
 * Configuration and server setup
     * Use of a Linux distribution designed for server use, e.g. Debian, Ubuntu Server, CentOS, RHEL, etc.  (Not Windows, most of this software stack is developed and maintained primarily on Linux so trying to run on Windows, even if possible, tends to create continuing problems)
@@ -99,13 +92,7 @@ All templates should consider the following best practices (adjust as needed):
 * Deployment
     * Basic instructions on how to update code on your production environment. No editing of files directly on the server.  (Fabric for physical server or VM, or whatever your PAAS calls for?)
 
+Timeline
+--------
 
-
-We've compiled a short list of `goals <http://en.wikipedia.org/wiki/SMART_criteria#Terms_behind_the_letters>`_ below. These are a work in progress and will be updated as needed.
-
-* Create Deployment wiki page outlining objectives and goals by April 3. This will also serve as the location to record and consolidate ideas presented on the mailing list.
-* Create ``feature/deployment`` branch to store notes and write docs for deployment by April 5.
-*  by April 9. Include links to PAAS-specific documentation regarding Django deployment. (Heroku and Dotcloud? Or maybe two that are a little less alike?)
-* Research 2 popular server provisioning tools and document findings by April 12. Include links to tool-specific documentation regarding Django deployment.  (e.g. Chef, Puppet, Salt stack, Ansible, etc)
-* Provide template/instructions for 1 PAAS option using the ``DatabaseRouter``.
 * Release v0.14 by May 1.
