@@ -61,7 +61,7 @@ Deliverables
         * Write 1 comprehensive guide for chosen PAAS to setup RapidSMS. Guide should start with the rapidsms-project-template and finish with a deployed project that follows the guidelines in the base template.
     * VM Guide
         * List popular VM providers. They all work.
-        * I think it would be useful to actually deploy a full project to a VM and record any gotchas here. Don't document the setup, just important things to think about.
+        * I think it would be useful to actually deploy a full project to a VM and record any gotchas here.
         * Provisioning
             * Useful to have something repeatable.
             * Can script with fabric. Maybe include link to Caktus project template?
