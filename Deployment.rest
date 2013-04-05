@@ -36,6 +36,8 @@ Deliverables
     * Advantages/disadvantages of each
         * Maintenance
         * Cost
+        * Configuration flexibility
+        * Configuration portability
         * Reasons to use one option over the other
 * Deployment Best Practices
     * Setup (high level)
