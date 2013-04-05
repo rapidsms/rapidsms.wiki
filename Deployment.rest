@@ -63,6 +63,7 @@ Deliverables
         * List popular VM providers. They all work.
         * I think it would be useful to actually deploy a full project to a VM and record any gotchas here.
         * Provisioning
+            * Pros and cons of using a provisioning tool
             * Useful to have something repeatable.
             * Can script with fabric. Maybe include link to Caktus project template?
             * Can also use tools like Chef, Puppet, etc.
@@ -78,19 +79,13 @@ Deliverables
 
 A Good Basic Setup
 ******************
-
-* Configuration and server setup
-    * Use of a Linux distribution designed for server use, e.g. Debian, Ubuntu Server, CentOS, RHEL, etc.  (Not Windows, most of this software stack is developed and maintained primarily on Linux so trying to run on Windows, even if possible, tends to create continuing problems)
-    * Use of a real database, not SQLite: PostgreSQL/MySQL. RapidSMS now uses `South <http://south.readthedocs.org/en/latest/databaseapi.html#database-specific-issues>`_, which recommends PostgreSQL as it supports all features.
-    * Celery with workers and ``celerybeat`` to handle scheduling. [Using Redis or RabbitMQ]
-    * Serving of static media outside of the WSGI stack. [Nginx or Amazon S3]
-    * Use of the ``DatabaseRouter`` with Celery
-    * Django logging configuration
-    * Don't store passwords/secure keys in your repository.
-* Provisioning
-    * Pros and cons of using a provisioning tool
-* Deployment
-    * Basic instructions on how to update code on your production environment. No editing of files directly on the server.  (Fabric for physical server or VM, or whatever your PAAS calls for?)
+* Use of a Linux distribution designed for server use, e.g. Debian, Ubuntu Server, CentOS, RHEL, etc.  (Not Windows, most of this software stack is developed and maintained primarily on Linux so trying to run on Windows, even if possible, tends to create continuing problems)
+* Use of a real database, not SQLite: PostgreSQL/MySQL. RapidSMS now uses `South <http://south.readthedocs.org/en/latest/databaseapi.html#database-specific-issues>`_, which recommends PostgreSQL as it supports all features.
+* Celery with workers and ``celerybeat`` to handle scheduling. [Using Redis or RabbitMQ]
+* Serving of static media outside of the WSGI stack. [Nginx or Amazon S3]
+* Use of the ``DatabaseRouter`` with Celery
+* Django logging configuration
+* Don't store passwords/secure keys in your repository.
 
 Timeline
 --------
