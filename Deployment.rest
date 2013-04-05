@@ -68,7 +68,7 @@ Deliverables
             * Can also use tools like Chef, Puppet, etc.
                 * Include links to tool's docs on deploying Django
         * Deployment
-            * You should probably use Fabric
+            * You should probably use Fabric. Maybe include sample deploy() fabric task, illustrating all the steps that need to occur.
             * Think about requirements and setting up a virtual environment
 * Update RapidSMS project template
     * Based on PAAS and VM guides, what common setup can be saved in the template?
