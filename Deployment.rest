@@ -65,6 +65,7 @@ Deliverables
         * List popular VM providers. They all work.
         * I think it would be useful to actually deploy a full project to a VM and record any gotchas here.
         * Provisioning
+            * (Dan started documenting this on a `branch <https://github.com/rapidsms/rapidsms/blob/provisioning/docs/topics/provisioning.rst>`_)
             * Pros and cons of using a provisioning tool
             * Useful to have something repeatable.
             * Can script with fabric. Maybe include link to Caktus project template?
