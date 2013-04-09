@@ -60,7 +60,7 @@ Deliverables
         * Research 2 popular PAAS options and document findings.
         * Include links to popular tutorials describing use with Django.
         * State advantages of each. Estimated monthly cost.
-        * Write 1 comprehensive guide for chosen PAAS to setup RapidSMS. Guide should start with the rapidsms-project-template and finish with a deployed project that follows the guidelines in the base template.
+        * **Link to 1 well-documented, external, comprehensive guide for chosen PAAS to setup RapidSMS that follows "A Good Basic Setup"**
     * VM Guide
         * List popular VM providers. They all work.
         * I think it would be useful to actually deploy a full project to a VM and record any gotchas here.
@@ -73,6 +73,7 @@ Deliverables
         * Deployment
             * You should probably use Fabric. Maybe include sample deploy() fabric task, illustrating all the steps that need to occur.
             * Think about requirements and setting up a virtual environment
+        * **Link to one well-documented external template that follows "A Good Basic Setup"**
 * Update RapidSMS project template
     * Based on PAAS and VM guides, what common setup can be saved in the template?
     * 404/500 templates
