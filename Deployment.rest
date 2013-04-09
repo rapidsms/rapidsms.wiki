@@ -64,17 +64,17 @@ Deliverables
     * VM Guide
         * List popular VM providers. They all work.
         * I think it would be useful to actually deploy a full project to a VM and record any gotchas here.
-        * Provisioning
-            * (Dan started documenting this on a `branch <https://github.com/rapidsms/rapidsms/blob/provisioning/docs/topics/provisioning.rst>`_)
-            * Pros and cons of using a provisioning tool
-            * Useful to have something repeatable.
-            * Can script with fabric. Maybe include link to Caktus project template?
-            * Can also use tools like Chef, Puppet, etc.
-                * Include links to tool's docs on deploying Django
-        * Deployment
-            * You should probably use Fabric. Maybe include sample deploy() fabric task, illustrating all the steps that need to occur.
-            * Think about requirements and setting up a virtual environment
-        * **Link to one well-documented external template that follows "A Good Basic Setup"**
+    * Provisioning
+        * (Dan started documenting this on a `branch <https://github.com/rapidsms/rapidsms/blob/provisioning/docs/topics/provisioning.rst>`_)
+        * Pros and cons of using a provisioning tool
+        * Useful to have something repeatable.
+        * Can script with fabric. Maybe include link to Caktus project template?
+        * Can also use tools like Chef, Puppet, etc.
+            * Include links to tool's docs on deploying Django
+    * Deployment
+        * You should probably use Fabric. Maybe include sample deploy() fabric task, illustrating all the steps that need to occur.
+        * Think about requirements and setting up a virtual environment
+    * **Link to one well-documented external template that follows "A Good Basic Setup"**
 * Update RapidSMS project template
     * Based on PAAS and VM guides, what common setup can be saved in the template?
     * 404/500 templates
