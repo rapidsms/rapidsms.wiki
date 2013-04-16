@@ -1,0 +1,11 @@
+This page is for the community to provide links to good examples of how to provision and deploy RapidSMS applications.
+
+Please try to include some information along with the link, about what the link is a good example of and who might benefit from it.
+
+rapidsms-salt
+-------------
+
+There's an example of provisioning a server for use with RapidSMS at
+https://github.com/caktus/rapidsms-salt. It uses SaltStack to provision
+a `Vagrant`_ virtual machine with the necessary servers, users, etc.,
+then has a fabfile that can deploy a basic RapidSMS app to it.
