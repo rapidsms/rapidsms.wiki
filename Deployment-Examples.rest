@@ -6,6 +6,9 @@ rapidsms-salt
 -------------
 
 There's an example of provisioning a server for use with RapidSMS at
-https://github.com/caktus/rapidsms-salt. It uses SaltStack to provision
+https://github.com/caktus/rapidsms-salt. It uses `SaltStack`_ to provision
 a `Vagrant`_ virtual machine with the necessary servers, users, etc.,
 then has a fabfile that can deploy a basic RapidSMS app to it.
+
+.. _SaltStack: http://saltstack.com/
+.. _Vagrant: http://vagrantup.com/
