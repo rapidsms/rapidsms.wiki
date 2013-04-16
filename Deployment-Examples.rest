@@ -12,3 +12,15 @@ then has a fabfile that can deploy a basic RapidSMS app to it.
 
 .. _SaltStack: http://saltstack.com/
 .. _Vagrant: http://vagrantup.com/
+
+rapidsms-deploy-dotcloud
+------------------------
+
+``rapidsms-deploy-dotcloud`` is an example of deploying RapidSMS using the
+`dotCloud`_ PaaS provider. It can be used like a normal Django project
+template. The template includes the relevant files and documentation for
+provisioning a server using dotCloud including, setting up separate web app,
+database, queue, and worker services. The source code is available on Github
+https://github.com/caktus/rapidsms-deploy-dotcloud
+
+.. _dotCloud: http://dotcloud.com/
