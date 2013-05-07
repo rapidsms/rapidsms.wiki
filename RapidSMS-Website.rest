@@ -1,8 +1,14 @@
 This document outlines the proposal to update the rapidsms.org website.
 
-* `Motivation`_
-* `Personas`_
-* `Sitemap`_
+* Overview
+    * `Motivation`_
+    * `Personas`_
+    * `Sitemap`_
+* Sections
+    * `Community`_
+
+Overview
+========
 
 .. motivation:
 
@@ -49,3 +55,22 @@ Sitemap
     * Download
     * Documentation
     * Code
+
+Community
+=========
+
+Model this page after `Django community <https://www.djangoproject.com/community/>`_. Allow users to add their own feeds via a form (after logging in).
+
+* Blog aggregator
+    * http://unicefstories.org/tag/rapidsms/
+    * http://fieldnotes.unicefusa.org/tag/rapidsms
+    * http://www.caktusgroup.com/blog/tags/rapidsms/
+    * http://jokkoinitiative.blogspot.com/search/label/RapidSMS
+    * http://www.buildafrica.org/category/rapidsms/
+* GitHub commits
+    * https://github.com/rapidsms/rapidsms/commits/develop.atom
+* Question/Answers
+    * Quora
+    * http://stackoverflow.com/feeds/tag?tagnames=rapidsms&sort=newest
+* Twitter feed
+    * https://twitter.com/search?q=rapidsms&src=typd
