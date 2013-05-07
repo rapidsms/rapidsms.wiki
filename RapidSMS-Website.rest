@@ -59,7 +59,7 @@ Sitemap
 Community
 =========
 
-Model this page after `Django community <https://www.djangoproject.com/community/>`_. Allow users to add their own feeds via a form (after logging in).
+Model this page after `Django community <https://www.djangoproject.com/community/>`_. Allow users to add their own feeds via a form (after logging in). Might be easiest to just use Django's `aggregator app <https://github.com/django/djangoproject.com/tree/master/aggregator>`_.
 
 * Blog aggregator
     * http://unicefstories.org/tag/rapidsms/
