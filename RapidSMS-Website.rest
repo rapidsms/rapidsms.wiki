@@ -1,5 +1,10 @@
 This document outlines the proposal to update the rapidsms.org website.
 
+* `Personas`_
+* `Sitemap`_
+
+.. personas:
+
 Personas
 --------
 
@@ -12,6 +17,8 @@ The website should be tailored for the following groups of people:
 * Government/NGO
     * Ministry of health interested in RapidSMS
     * Country office who heard about RapidSMS
+
+.. sitemap:
 
 Sitemap
 -------
