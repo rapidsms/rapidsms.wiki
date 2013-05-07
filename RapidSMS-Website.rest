@@ -74,3 +74,28 @@ Model this page after `Django community <https://www.djangoproject.com/community
     * http://stackoverflow.com/feeds/tag?tagnames=rapidsms&sort=newest
 * Twitter feed
     * https://twitter.com/search?q=rapidsms&src=typd
+* Flickr
+    * http://www.flickr.com/photos/tags/rapidsms/
+
+Projects
+--------
+
+* Project Name
+* Organization (e.g. UNICEF, MAMA, etc.)
+* Logo
+* Description
+* Details
+* Challenge(s)
+* Audience
+* Key Technologies
+* Metrics/Evidence
+* Category
+* Photos/Images
+* Geography/Country
+* Status Flag (needs review, published)
+* Date Submited
+* Date Started
+* Links to code
+* Attach file
+* Backends/Carriers
+
