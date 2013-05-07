@@ -1,0 +1,36 @@
+This document outlines the proposal to update the rapidsms.org website.
+
+Personas
+--------
+
+The website should be tailored for the following groups of people:
+
+* Developer
+    * RapidSMS developer
+    * Django developer
+    * Programmer who wants to do SMS
+* Government/NGO
+    * Ministry of health interested in RapidSMS
+    * Country office who heard about RapidSMS
+
+Sitemap
+-------
+
+* Home
+    * Short description of RapidSMS
+    * Latest release
+    * Link to docs, tutorial, and installation pages
+    * Featured case study
+* What is RapidSMS?
+    * Comparison: Grid with checkmarks
+* Case Studies
+    * RapidSMS projects around the world (with map)
+    * Submit New Case Study
+* Community
+    * Community aggregator, blogs, rss, etc.
+    * Who uses it
+    * Apps/Backends
+* Get Involved
+    * Download
+    * Documentation
+    * Code
