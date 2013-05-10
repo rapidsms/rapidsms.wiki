@@ -35,7 +35,7 @@ User Generated Content
 ----------------------
 
 * Anyone can create an account
-* Allow GitHub login
+* Allow GitHub login (or require?)
 * Can add/edit project
 * Can add/edit package
 
@@ -191,6 +191,14 @@ Detail Page
 * Link to repo URL
 
 
+Edit Page
+---------
+
+* Requires login
+* You can only edit projects that you create (maybe in future, base it off GitHub account?)
+* Admins can edit all projects
+
+
 Packages
 ********
 
@@ -238,6 +246,13 @@ Detail Page
 * List associated projects, if any
 * List countries, if any
 * Not trying to re-create https://crate.io/packages/django-scribbler/, just basic info. Latest version.
+
+
+Edit Page
+---------
+
+* Requires login
+* Anyone can edit? Auto-fill details from PyPi and don't allow any editing?
 
 
 People
@@ -290,3 +305,5 @@ Questions
 * Possibly include a demo?
 * List RapidSMS companies
 * Integration with Leapfrog.io?
+* Should project edits require review?
+* Require GitHub login?
