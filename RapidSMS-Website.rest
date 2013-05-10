@@ -122,6 +122,9 @@ Help
 Projects
 --------
 
+Fields
+******
+
 * Project Name
 * Author name (UNICEF, Caktus, etc.)
 * Author URL
@@ -130,15 +133,29 @@ Projects
     * Audience
     * Key Technologies
     * Metrics/Evidence
-* Category
-* Photos/Images
-* Geography/Country
+* Project Taxonomy (M2M)
+* Country
 * Status Flag (needs review, published)
 * Date Submited
 * Date Started
 * Links to code
 * Attach file
-* Backends/Carriers
+
+Listing Page
+************
+
+* **Browse RapidSMS projects from around the world**
+* URL: ``rapidsms.org/projects/``
+* Audience: Developers & Gov.
+* Search box
+* Filter by project taxonomy
+* Filter by region
+* http://datamaps.github.io/
+* http://bl.ocks.org/markmarkoh/4255924
+
+
+Detail Page
+***********
 
 .. packages:
 
