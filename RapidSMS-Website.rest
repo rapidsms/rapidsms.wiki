@@ -38,6 +38,7 @@ User Generated Content
 * Allow GitHub login (or require?)
 * Can add/edit project
 * Can add/edit package
+* Can edit profile
 
 
 Taxonomy/Grouping
