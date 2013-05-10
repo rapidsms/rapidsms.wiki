@@ -226,8 +226,9 @@ People
 * Simpler version of https://people.djangoproject.com/
 * Not sure it needs a listing page at first
 
+
 Detail Page
------------
+~~~~~~~~~~~
 
 * Like http://raspberry.io/users/csmith/
 * Country
