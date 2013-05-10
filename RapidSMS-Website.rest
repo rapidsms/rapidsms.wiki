@@ -26,6 +26,9 @@ Motivation
 
 The old RapidSMS website (currently offline) catered well to government and NGO groups, but didn't focus as much on the developer side of the story. RapidSMS, being a framework built on top of Django, requires a developer to install and develop custom apps, so we'd like to provide better resources for them.
 
+* Highlight projects all over the world
+* Show the global developer community
+
 .. personas:
 
 Personas
