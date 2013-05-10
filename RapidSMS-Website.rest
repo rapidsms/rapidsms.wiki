@@ -42,9 +42,6 @@ Sitemap
     * Link to docs, tutorial, and installation pages
     * Featured case study
 
-* Case Studies
-    * RapidSMS projects around the world (with map)
-    * Submit New Case Study
 * Community
     * Community aggregator, blogs, rss, etc.
     * Who uses it
@@ -112,6 +109,9 @@ Help
 Projects
 ********
 
+**Browse RapidSMS projects from around the world**
+* User contributed
+
 Fields
 ~~~~~~
 
@@ -148,7 +148,6 @@ Example Projects
 Listing Page
 ~~~~~~~~~~~~
 
-* **Browse RapidSMS projects from around the world**
 * URL: ``rapidsms.org/projects/``
 * Audience: Developers & Gov.
 * Search box
