@@ -110,7 +110,8 @@ Projects
 Packages
 --------
 
-RapidSMS apps and backends, listed together.
+**RapidSMS apps and backends, listed together.**
+Audience: Developers
 
 * Background task/schedule to contact `PyPI <https://github.com/opencomparison/opencomparison/blob/master/package/pypi.py>`_
 
