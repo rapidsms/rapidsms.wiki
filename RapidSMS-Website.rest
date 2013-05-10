@@ -66,9 +66,10 @@ Sitemap
 Home
 ----
 
+* **RapidSMS: Your custom SMS development framework**
 * URL: ``rapidsms.org``
 * Audience: Developers & Govt.
-* Short description of RapidSMS -- "Your custom SMS development framework"
+* Short description of RapidSMS
 * Latest release
 * Featured case study
 
@@ -76,10 +77,11 @@ Home
 About
 -----
 
-* **Simple CMS page**
+* **What is RapidSMS**
 * URL: ``rapidsms.org/about/``
 * What is RapidSMS?
-* Comparison: Grid with checkmarks
+* Two columns: For NGOs/For Developers. Developers: Show code `snippet <http://rapidsms.readthedocs.org/en/develop/intro/overview.html#rapidsms-at-a-glance>`_.
+* Comparison: How is RapidSMS different than FrontlineSMS, DHIS2 and OpenMRS?
 
 
 Community
