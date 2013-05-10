@@ -1,22 +1,7 @@
 This document outlines the proposal to update the rapidsms.org website.
 
 .. contents:: Table of Contents
-
-* Overview
-    * `Motivation`_
-    * `Personas`_
-    * `Sitemap`_
-    * `Questions`_
-* Sitemap
-    * `About`_
-    * `Community`_
-        * `Feeds`_
-        * `Projects`_
-        * `Packages`_
-        * `People`_
-        * `Help`_
-    * `Download`_
-    * `Documentation`_
+    :depth: 2
 
 Overview
 ========
@@ -81,8 +66,11 @@ Countries
 
 * All world countries
 
+Sitemap
+=======
+
 About
-=====
+-----
 
 * **Simple CMS page**
 * URL: ``rapidsms.org/about/``
@@ -90,10 +78,10 @@ About
 * Comparison: Grid with checkmarks
 
 Community
-=========
+---------
 
 Feeds
------
+*****
 
 Model this page after `Django community <https://www.djangoproject.com/community/>`_. Allow users to add their own feeds via a form (after logging in). Might be easiest to just use Django's `aggregator app <https://github.com/django/djangoproject.com/tree/master/aggregator>`_.
 
@@ -115,17 +103,17 @@ Model this page after `Django community <https://www.djangoproject.com/community
     * http://www.flickr.com//photos/tags/rapidsms/show/?embed=1
 
 Help
-----
+****
 
 * Join the mailing list
 * Find us on #rapidsms
 * Report a bug
 
 Projects
---------
+********
 
 Fields
-******
+~~~~~~
 
 * Project Name
 * Author name (UNICEF, Caktus, etc.)
@@ -144,7 +132,7 @@ Fields
 * Attach file
 
 Example Projects
-****************
+~~~~~~~~~~~~~~~~
 
 * RapidSMS Rwanda
 * Project Mwana (Zambia and Malawi)
@@ -158,7 +146,7 @@ Example Projects
 * Monitoring Supplies (Nigeria)
 
 Listing Page
-************
+~~~~~~~~~~~~
 
 * **Browse RapidSMS projects from around the world**
 * URL: ``rapidsms.org/projects/``
@@ -173,12 +161,12 @@ Maps
 * The region views are nice. Show Africa with countries highlighted.
 
 Detail Page
-***********
+~~~~~~~~~~~
 
-.. packages:
+
 
 Packages
---------
+********
 
 * **RapidSMS apps and backends, listed together.**
 * Audience: Developers
@@ -186,7 +174,7 @@ Packages
 * Highlight properly packaged apps. PyPI + setup.py = good. Only on GitHub, no setup.py, installable via submodule = bad.
 
 Fields
-******
+~~~~~~
 
 * Name
 * Slug
@@ -204,7 +192,7 @@ Fields
 * Country (M2M) - Maybe? This is a backend-only field. Which countries has this backend been used in? Useful information.
 
 Listing Page
-************
+~~~~~~~~~~~~
 
 * URL: ``rapidsms.org/packages/``
 * Search box
@@ -214,7 +202,7 @@ Listing Page
 * Much like https://crate.io/?has_releases=on&q=scribbler
 
 Detail Page
-***********
+~~~~~~~~~~~
 
 * URL: ``rapidsms.org/packages/rapidsms-twilio/``
 * Simple, list out details
@@ -223,13 +211,13 @@ Detail Page
 * Not trying to re-create https://crate.io/packages/django-scribbler/, just basic info. Latest version.
 
 People
-------
+******
 
 * URL: ``rapidsms.org/people/``
 * http://raspberry.io/users/csmith/
 
 Download
-========
+--------
 
 * **Simple page that links developers to download RapidSMS**
 * Audience: Developers
@@ -240,7 +228,7 @@ Download
 * Report a bug
 
 Documentation
-=============
+-------------
 
 Direct link to http://rapidsms.readthedocs.org/en/develop/
 
