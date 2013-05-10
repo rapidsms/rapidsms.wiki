@@ -193,7 +193,7 @@ Detail Page
 
 
 Edit Page
----------
+~~~~~~~~~
 
 * Requires login
 * You can only edit projects that you create (maybe in future, base it off GitHub account?)
@@ -250,7 +250,7 @@ Detail Page
 
 
 Edit Page
----------
+~~~~~~~~~
 
 * Requires login
 * Anyone can edit? Auto-fill details from PyPi and don't allow any editing?
