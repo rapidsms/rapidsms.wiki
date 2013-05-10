@@ -118,6 +118,12 @@ Fields
 * Name
 * Slug
 * Type (Application or Backend)
-* Category
+* Project Taxonomy
+* Description
+* Repo URL
 * PyPi URL
 * PyPi Download #
+* Last updated
+* Has documentation?
+* Has tests?
+* Associated projects
