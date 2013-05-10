@@ -138,6 +138,7 @@ Fields
 Listing Page
 ************
 
+* ``rapidsms.org/packages/``
 * Search box
 * Filter by backend/application type
 * Filter by project taxonomy
@@ -147,6 +148,7 @@ Listing Page
 Detail Page
 ***********
 
+* ``rapidsms.org/packages/rapidsms-twilio/``
 * Simple, list out details
 * List associated projects, if any
 * List countries, if any
