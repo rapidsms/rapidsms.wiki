@@ -116,7 +116,7 @@ Packages
 * **RapidSMS apps and backends, listed together.**
 * Audience: Developers
 * Background task/schedule to contact `PyPI <https://github.com/opencomparison/opencomparison/blob/master/package/pypi.py>`_
-* Highlight properly packaged apps. PyPI + setup.py == good. Only on GitHub, no setup.py, installable via submodule == bad.
+* Highlight properly packaged apps. PyPI + setup.py = good. Only on GitHub, no setup.py, installable via submodule = bad.
 
 Fields
 ******
