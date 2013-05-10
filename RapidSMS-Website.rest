@@ -57,6 +57,7 @@ Countries
 *********
 
 * All world countries
+* Django model for name selection, match up with datamaps (see `Projects`_)
 
 
 Sitemap
