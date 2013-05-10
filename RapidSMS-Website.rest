@@ -1,5 +1,7 @@
 This document outlines the proposal to update the rapidsms.org website.
 
+.. contents:: Table of Contents
+
 * Overview
     * `Motivation`_
     * `Personas`_
