@@ -289,3 +289,4 @@ Questions
 * Should we have a Version model that tracks RapidSMS releases? Tied to apps/backends for compatibility?
 * Possibly include a demo?
 * List RapidSMS companies
+* Integration with Leapfrog.io?
