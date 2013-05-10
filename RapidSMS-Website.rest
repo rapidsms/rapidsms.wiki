@@ -4,6 +4,7 @@ This document outlines the proposal to update the rapidsms.org website.
     * `Motivation`_
     * `Personas`_
     * `Sitemap`_
+    * `Questions`_
 * Sitemap
     * `About`_
     * `Community`_
@@ -186,3 +187,10 @@ Documentation
 =============
 
 Direct link to http://rapidsms.readthedocs.org/en/develop/
+
+
+
+Questions
+=========
+
+* Should we have a Version model that tracks RapidSMS releases? Tied to apps/backends for compatibility?
