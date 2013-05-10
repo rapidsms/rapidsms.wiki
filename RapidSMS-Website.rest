@@ -6,6 +6,7 @@ This document outlines the proposal to update the rapidsms.org website.
     * `Sitemap`_
 * Sections
     * `Community`_
+    * `Packages`_
 
 Overview
 ========
@@ -106,6 +107,8 @@ Projects
 * Links to code
 * Attach file
 * Backends/Carriers
+
+.. packages:
 
 Packages
 --------
