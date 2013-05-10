@@ -63,13 +63,21 @@ Sitemap
     * Who uses it
     * Apps/Backends
 
+Taxonomy/Grouping
+-----------------
+
 Project Taxonomy
-----------------
+****************
 
 * Appointments
 * Supply Chain
 * Registration
 * Polling
+
+Countries
+*********
+
+* All world countries
 
 About
 =====
@@ -115,14 +123,13 @@ Projects
 --------
 
 * Project Name
-* Organization (e.g. UNICEF, MAMA, etc.)
-* Logo
+* Author name (UNICEF, Caktus, etc.)
+* Author URL
 * Description
-* Details
-* Challenge(s)
-* Audience
-* Key Technologies
-* Metrics/Evidence
+    * Challenge(s)
+    * Audience
+    * Key Technologies
+    * Metrics/Evidence
 * Category
 * Photos/Images
 * Geography/Country
