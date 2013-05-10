@@ -110,7 +110,7 @@ Projects
 Packages
 --------
 
-RapidSMS apps and backends.
+RapidSMS apps and backends, listed together.
 
 Fields
 ******
@@ -118,7 +118,7 @@ Fields
 * Name
 * Slug
 * Type (Application or Backend)
-* Project Taxonomy
+* Project Taxonomy (M2M)
 * Description
 * Repo URL
 * PyPi URL
@@ -126,4 +126,17 @@ Fields
 * Last updated
 * Has documentation?
 * Has tests?
-* Associated projects
+* Associated projects (M2M)
+* Country (M2M) - Maybe? This is a backend-only field. Which countries has this backend been used in? Useful information.
+
+Listing Page
+************
+
+* Search box
+* Filter by backend/application type
+* Filter by project taxonomy
+* Sort by name, # downloads, last updated
+
+Detail Page
+***********
+
