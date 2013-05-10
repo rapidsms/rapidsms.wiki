@@ -9,10 +9,10 @@ This document outlines the proposal to update the rapidsms.org website.
     * `About`_
     * `Community`_
         * `Feeds`_
-        * `Help`_
         * `Projects`_
         * `Packages`_
         * `People`_
+        * `Help`_
     * `Download`_
     * `Documentation`_
 
