@@ -106,6 +106,7 @@ Help
 
 * Join the mailing list
 * Find us on #rapidsms
+* Report a bug
 
 Projects
 --------
