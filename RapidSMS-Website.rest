@@ -98,6 +98,7 @@ Model this page after `Django community <https://www.djangoproject.com/community
     * https://twitter.com/search?q=rapidsms&src=typd
 * Flickr
     * http://www.flickr.com/photos/tags/rapidsms/
+    * http://www.flickr.com//photos/tags/rapidsms/show/?embed=1
 
 Projects
 --------
