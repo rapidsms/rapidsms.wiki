@@ -141,6 +141,20 @@ Fields
 * Links to code
 * Attach file
 
+Example Projects
+****************
+
+* RapidSMS Rwanda
+* Project Mwana (Zambia and Malawi)
+* M-Trac (Uganda)
+* The Pamoja Project (Kenya)
+* EpiSurveyor for PBF verification (Mozambique)
+* Improving EID TAT (Tanzania)
+* MAMA South Africa
+* Mother Baby Pair Tracking (South Africa)
+* Supply Chain Management (Ethiopia)
+* Monitoring Supplies (Nigeria)
+
 Listing Page
 ************
 
@@ -150,6 +164,9 @@ Listing Page
 * Search box
 * Filter by project taxonomy
 * Filter by region
+
+Maps
+
 * http://datamaps.github.io/
 * http://bl.ocks.org/markmarkoh/4255924
 
