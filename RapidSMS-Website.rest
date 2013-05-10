@@ -5,9 +5,13 @@ This document outlines the proposal to update the rapidsms.org website.
     * `Personas`_
     * `Sitemap`_
 * Sections
+    * About
+    * Download
     * `Community`_
+        * `Feeds`_
         * `Projects`_
         * `Packages`_
+        * `People`_
 
 Overview
 ========
@@ -68,6 +72,9 @@ Project Taxonomy
 
 Community
 =========
+
+Feeds
+-----
 
 Model this page after `Django community <https://www.djangoproject.com/community/>`_. Allow users to add their own feeds via a form (after logging in). Might be easiest to just use Django's `aggregator app <https://github.com/django/djangoproject.com/tree/master/aggregator>`_.
 
