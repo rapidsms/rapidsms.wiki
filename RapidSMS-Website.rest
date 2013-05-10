@@ -109,7 +109,7 @@ Help
 Projects
 ********
 
-**Browse RapidSMS projects from around the world**
+* **Browse RapidSMS projects from around the world**
 * User contributed
 
 Fields
