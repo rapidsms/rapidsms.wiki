@@ -112,6 +112,8 @@ Packages
 
 RapidSMS apps and backends, listed together.
 
+* Background task/schedule to contact `PyPI <https://github.com/opencomparison/opencomparison/blob/master/package/pypi.py>`_
+
 Fields
 ******
 
@@ -139,4 +141,3 @@ Listing Page
 
 Detail Page
 ***********
-
