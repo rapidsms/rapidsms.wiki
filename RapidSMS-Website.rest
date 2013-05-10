@@ -56,6 +56,14 @@ Sitemap
     * Documentation
     * Code
 
+Project Taxonomy
+----------------
+
+* Appointments
+* Supply Chain
+* Registration
+* Polling
+
 Community
 =========
 
@@ -99,3 +107,17 @@ Projects
 * Attach file
 * Backends/Carriers
 
+Packages
+--------
+
+RapidSMS apps and backends.
+
+Fields
+******
+
+* Name
+* Slug
+* Type (Application or Backend)
+* Category
+* PyPi URL
+* PyPi Download #
