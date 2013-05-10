@@ -162,3 +162,8 @@ Detail Page
 * List associated projects, if any
 * List countries, if any
 * Not trying to re-create https://crate.io/packages/django-scribbler/, just basic info. Latest version.
+
+People
+------
+
+Profiles...
