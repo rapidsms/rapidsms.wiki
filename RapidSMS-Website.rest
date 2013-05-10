@@ -167,9 +167,8 @@ Listing Page
 
 Maps
 
-* http://datamaps.github.io/
-* http://bl.ocks.org/markmarkoh/4255924
-
+* I like `datamaps <http://datamaps.github.io/>`_ (`cool demo <http://bl.ocks.org/markmarkoh/4255924>`_ that demonstrates relative size comparisons, e.g. # of rapidsms projects)
+* The region views are nice. Show Africa with countries highlighted.
 
 Detail Page
 ***********
