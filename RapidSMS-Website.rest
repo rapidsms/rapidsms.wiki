@@ -3,10 +3,10 @@ This document outlines the proposal to update the rapidsms.org website.
 .. contents:: Table of Contents
     :depth: 3
 
+
 Overview
 ========
 
-.. motivation:
 
 Motivation
 ----------
@@ -16,7 +16,6 @@ The old RapidSMS website (currently offline) catered well to government and NGO 
 * Highlight projects all over the world
 * Show the global developer community
 
-.. personas:
 
 Personas
 --------
@@ -31,24 +30,10 @@ The website should be tailored for the following groups of people:
     * Ministry of health interested in RapidSMS
     * Country office who heard about RapidSMS
 
-.. sitemap:
-
-Sitemap
--------
-
-* Home
-    * Short description of RapidSMS
-    * Latest release
-    * Link to docs, tutorial, and installation pages
-    * Featured case study
-
-* Community
-    * Community aggregator, blogs, rss, etc.
-    * Who uses it
-    * Apps/Backends
 
 Taxonomy/Grouping
 -----------------
+
 
 Project Taxonomy
 ****************
@@ -58,13 +43,26 @@ Project Taxonomy
 * Registration
 * Polling
 
+
 Countries
 *********
 
 * All world countries
 
+
 Sitemap
 =======
+
+
+Home
+----
+
+* URL: ``rapidsms.org``
+* Audience: Developers & Govt.
+* Short description of RapidSMS -- "Your custom SMS development framework"
+* Latest release
+* Featured case study
+
 
 About
 -----
@@ -74,8 +72,10 @@ About
 * What is RapidSMS?
 * Comparison: Grid with checkmarks
 
+
 Community
 ---------
+
 
 Feeds
 *****
@@ -99,6 +99,7 @@ Model this page after `Django community <https://www.djangoproject.com/community
     * http://www.flickr.com/photos/tags/rapidsms/
     * http://www.flickr.com//photos/tags/rapidsms/show/?embed=1
 
+
 Help
 ****
 
@@ -106,11 +107,13 @@ Help
 * Find us on #rapidsms
 * Report a bug
 
+
 Projects
 ********
 
 * **Browse RapidSMS projects from around the world**
 * User contributed
+
 
 Fields
 ~~~~~~
@@ -145,6 +148,7 @@ Example Projects
 * Supply Chain Management (Ethiopia)
 * Monitoring Supplies (Nigeria)
 
+
 Listing Page
 ~~~~~~~~~~~~
 
@@ -159,9 +163,9 @@ Maps
 * I like `datamaps <http://datamaps.github.io/>`_ (`cool demo <http://bl.ocks.org/markmarkoh/4255924>`_ that demonstrates relative size comparisons, e.g. # of rapidsms projects)
 * The region views are nice. Show Africa with countries highlighted.
 
+
 Detail Page
 ~~~~~~~~~~~
-
 
 
 Packages
@@ -171,6 +175,7 @@ Packages
 * Audience: Developers
 * Background task/schedule to contact `PyPI <https://github.com/opencomparison/opencomparison/blob/master/package/pypi.py>`_
 * Highlight properly packaged apps. PyPI + setup.py = good. Only on GitHub, no setup.py, installable via submodule = bad.
+
 
 Fields
 ~~~~~~
@@ -190,6 +195,7 @@ Fields
 * Associated projects (M2M)
 * Country (M2M) - Maybe? This is a backend-only field. Which countries has this backend been used in? Useful information.
 
+
 Listing Page
 ~~~~~~~~~~~~
 
@@ -200,6 +206,7 @@ Listing Page
 * Green icon if on PyPi?
 * Much like https://crate.io/?has_releases=on&q=scribbler
 
+
 Detail Page
 ~~~~~~~~~~~
 
@@ -209,11 +216,13 @@ Detail Page
 * List countries, if any
 * Not trying to re-create https://crate.io/packages/django-scribbler/, just basic info. Latest version.
 
+
 People
 ******
 
 * URL: ``rapidsms.org/people/``
 * http://raspberry.io/users/csmith/
+
 
 Download
 --------
@@ -225,6 +234,7 @@ Download
 * Link to download latest version from PyPi
 * Link to GitHub repository
 * Report a bug
+
 
 Documentation
 -------------
