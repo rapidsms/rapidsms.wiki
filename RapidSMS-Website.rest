@@ -81,6 +81,7 @@ About
 * URL: ``rapidsms.org/about/``
 * What is RapidSMS?
 * Two columns: For NGOs/For Developers. Developers: Show code `snippet <http://rapidsms.readthedocs.org/en/develop/intro/overview.html#rapidsms-at-a-glance>`_.
+* Feature list
 * Comparison: How is RapidSMS different than FrontlineSMS, DHIS2 and OpenMRS? Include comparison table.
 
 
@@ -122,8 +123,8 @@ Help
 Projects
 ********
 
-* **Browse RapidSMS projects from around the world**
-* User contributed
+* **Browse RapidSMS installations from around the world**
+* User contributed, see `User Generated Content`_
 
 
 Fields
@@ -142,8 +143,10 @@ Fields
 * Status Flag (needs review, published)
 * Date Submited
 * Date Started
-* Links to code
+* Repo URL
 * Attach file
+* Estimated # of users
+
 
 Example Projects
 ~~~~~~~~~~~~~~~~
@@ -178,6 +181,14 @@ Maps
 Detail Page
 ~~~~~~~~~~~
 
+* URL: ``rapidsms.org/projects/project-mwana/``
+* Audience: Developers & Gov.
+* List out model fields
+* Description
+* Include region map with country highlighted
+* Reused apps/backends, with links to detail pages
+* Link to repo URL
+
 
 Packages
 ********
@@ -194,7 +205,7 @@ Fields
 * Name
 * Slug
 * Type (Application or Backend)
-* Project Taxonomy (M2M)
+* Project Taxonomy (M2M) -- django-selectable
 * Description
 * Repo URL
 * PyPi URL
@@ -232,10 +243,15 @@ People
 ******
 
 * **Members of the RapidSMS community**
+* Simpler version of https://people.djangoproject.com/
+
+Listing Page
+~~~~~~~~~~~~
+
 * URL: ``rapidsms.org/people/``
 * Audience: Developers
-* Simpler version of https://people.djangoproject.com/
-* Not sure it needs a listing page at first
+* Filter by region
+* Search box
 
 
 Detail Page
@@ -244,6 +260,7 @@ Detail Page
 * Like http://raspberry.io/users/csmith/
 * Country
 * List projects
+* Follow?
 
 
 Download
@@ -269,3 +286,5 @@ Questions
 =========
 
 * Should we have a Version model that tracks RapidSMS releases? Tied to apps/backends for compatibility?
+* Possibly include a demo?
+* List RapidSMS companies
