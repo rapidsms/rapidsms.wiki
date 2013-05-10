@@ -176,6 +176,7 @@ Download
 ========
 
 * URL: ``rapidsms.org/download/``
+* Link to `installation <http://rapidsms.readthedocs.org/en/develop/intro/install/index.html>`_ section of docs
 * Link to download latest version from PyPi
 * Link to GitHub repository
 
