@@ -9,6 +9,7 @@ This document outlines the proposal to update the rapidsms.org website.
     * `About`_
     * `Community`_
         * `Feeds`_
+        * `Help`_
         * `Projects`_
         * `Packages`_
         * `People`_
@@ -99,6 +100,12 @@ Model this page after `Django community <https://www.djangoproject.com/community
 * Flickr
     * http://www.flickr.com/photos/tags/rapidsms/
     * http://www.flickr.com//photos/tags/rapidsms/show/?embed=1
+
+Help
+----
+
+* Join the mailing list
+* Find us on #rapidsms
 
 Projects
 --------
