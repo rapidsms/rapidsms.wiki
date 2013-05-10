@@ -126,6 +126,7 @@ Fields
 * PyPi URL
 * PyPi Download #
 * Last updated
+* Version
 * Has documentation?
 * Has tests?
 * Associated projects (M2M)
