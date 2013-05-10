@@ -6,7 +6,8 @@ This document outlines the proposal to update the rapidsms.org website.
     * `Sitemap`_
 * Sections
     * `Community`_
-    * `Packages`_
+        * `Projects`_
+        * `Packages`_
 
 Overview
 ========
