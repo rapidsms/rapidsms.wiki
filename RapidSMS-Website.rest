@@ -137,7 +137,12 @@ Listing Page
 * Search box
 * Filter by backend/application type
 * Filter by project taxonomy
-* Sort by name, # downloads, last updated
+* Green icon if on PyPi?
+* Much like https://crate.io/?has_releases=on&q=scribbler
 
 Detail Page
 ***********
+
+* Simple, list out details
+* List associated projects, if any
+* List countries, if any
