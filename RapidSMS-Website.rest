@@ -129,10 +129,10 @@ Fields
 * Author name (UNICEF, Caktus, etc.)
 * Author URL
 * Description
-    * Challenge(s)
-    * Audience
-    * Key Technologies
-    * Metrics/Evidence
+* Challenge(s)
+* Audience
+* Key Technologies
+* Metrics/Evidence
 * Project Taxonomy (M2M)
 * Country
 * Status Flag (needs review, published)
