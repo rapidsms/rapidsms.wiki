@@ -31,6 +31,15 @@ The website should be tailored for the following groups of people:
     * Country office who heard about RapidSMS
 
 
+User Generated Content
+----------------------
+
+* Anyone can create an account
+* Allow GitHub login
+* Can add/edit project
+* Can add/edit package
+
+
 Taxonomy/Grouping
 -----------------
 
