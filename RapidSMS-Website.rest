@@ -48,8 +48,7 @@ Sitemap
     * Latest release
     * Link to docs, tutorial, and installation pages
     * Featured case study
-* What is RapidSMS?
-    * Comparison: Grid with checkmarks
+
 * Case Studies
     * RapidSMS projects around the world (with map)
     * Submit New Case Study
@@ -69,6 +68,14 @@ Project Taxonomy
 * Supply Chain
 * Registration
 * Polling
+
+About
+=====
+
+* **Simple CMS page**
+* URL: ``rapidsms.org/about/``
+* What is RapidSMS?
+* Comparison: Grid with checkmarks
 
 Community
 =========
