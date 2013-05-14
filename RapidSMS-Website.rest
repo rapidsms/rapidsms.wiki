@@ -27,10 +27,16 @@ Personas
 The website should be tailored for the following groups of people:
 
 * Developer
+    * Questions they'll ask:
+        * What pluggable backends are there?
     * RapidSMS developer
     * Django developer
     * Programmer who wants to do SMS
-* Government/NGO
+* Program Person/Government/NGO
+    * Questions they'll ask:
+        * Why choose RapidSMS
+        * How do I use it?
+        * Who do I hire to build stuff for me?
     * Ministry of health interested in RapidSMS
     * Country office who heard about RapidSMS
 
