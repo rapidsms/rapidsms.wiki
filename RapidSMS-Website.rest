@@ -18,6 +18,7 @@ Website goals:
 * Provide overview of RapidSMS
 * Highlight projects all over the world
 * Show the global developer community
+* Be the primary resource for finding reusable apps and backends
 
 
 Personas
