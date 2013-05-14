@@ -34,7 +34,7 @@ The website should be tailored for the following groups of people:
     * Programmer who wants to do SMS
 * Program Person/Government/NGO
     * Questions they'll ask:
-        * Why choose RapidSMS
+        * Why choose RapidSMS?
         * How do I use it?
         * Who do I hire to build stuff for me?
     * Ministry of health interested in RapidSMS
