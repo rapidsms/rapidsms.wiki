@@ -151,7 +151,7 @@ Fields
 * Key Technologies
 * Metrics/Evidence
 * Project Taxonomy (M2M)
-* Country
+* Countries (M2M)
 * Status Flag (needs review, published)
 * Date Submited
 * Date Started
