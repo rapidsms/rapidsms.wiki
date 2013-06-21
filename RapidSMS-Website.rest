@@ -85,6 +85,19 @@ Countries
 * Django model for name selection, match up with datamaps (see `Projects`_)
 
 
+Estimated Number of Users
+*************************
+
+Limit options to:
+
+* Under 100
+* 100-1,000
+* 1,000-5,000
+* 5,000-100,000
+* 100,000+
+
+
+
 Sitemap
 =======
 
