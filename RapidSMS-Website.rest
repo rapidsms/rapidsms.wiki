@@ -58,11 +58,25 @@ Taxonomy/Grouping
 Project Taxonomy
 ****************
 
-* Appointments
-* Supply Chain
-* Registration
-* Polling
+* Functional
+    * Appointments
+    * Reminders
+    * Supply & Logistics
+    * Registration
+    * Polling
+    * Lab results delivery
+    * Patient tracing
 
+* Programmatic/Thematic
+    * EID (early infant diagnosis)
+    * PMTCT (prevention of mother to child transmission)
+    * HIV & AIDS
+    * Nutrition
+    * ANC (antenatal care)
+    * PNC (postnatal care)
+    * Communication for behavior change
+    * Treatment adherence
+    * Birth registration 
 
 Countries
 *********
