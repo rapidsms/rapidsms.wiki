@@ -60,23 +60,34 @@ Project Taxonomy
 
 * Functional
     * Appointments
-    * Reminders
+    * Scheduling & Reminders
     * Supply & Logistics
     * Registration
     * Polling
     * Lab results delivery
     * Patient tracing
+    * Group coordination
 
 * Programmatic/Thematic
     * EID (early infant diagnosis)
     * PMTCT (prevention of mother to child transmission)
     * HIV & AIDS
-    * Nutrition
+    * Nutrition and micronutrient fulfillment
     * ANC (antenatal care)
     * PNC (postnatal care)
     * Communication for behavior change
     * Treatment adherence
-    * Birth registration 
+    * Pregnancy registration
+    * Birth notification
+    * Family planning
+    * Management of childhood illness
+    * Growth monitoring & Nutrition
+    * Routine immunizations
+    * Referrals
+    * Education
+    * WASH (water and sanitation)
+    * Accountability
+    * STI prevention & management
 
 Countries
 *********
