@@ -195,6 +195,7 @@ Fields
 * Repo URL
 * Project URL
 * Attach file
+* Image field (e.g. project logo)
 * Estimated # of users
 
 
