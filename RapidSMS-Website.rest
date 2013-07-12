@@ -193,6 +193,7 @@ Fields
 * Date Submited
 * Date Started
 * Repo URL
+* Project URL
 * Attach file
 * Estimated # of users
 
