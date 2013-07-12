@@ -181,8 +181,7 @@ Fields
 ~~~~~~
 
 * Project Name
-* Author name (UNICEF, Caktus, etc.)
-* Author URL
+* Authors (M2M to profile)
 * Description
 * Challenge(s)
 * Audience
