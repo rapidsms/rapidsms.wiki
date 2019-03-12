@@ -8,4 +8,4 @@ Bulk SMS has a term that used to send number of messages in large mobile numbers
 * 150 per Day The Average Person Looks Their Mobile 
 * 19% Average Click Through Rate
 
-So, add sms marketing in your business and enjoy the benefit on it. [Bulk SMS](htts://sms.to/bulk) is one of the best bulk text and voice messages service provider at very affordable price with customized solution as per customers need. 
+So, add sms marketing in your business and enjoy the benefit on it. [Bulk SMS](https://sms.to/bulk) is one of the best bulk text and voice messages service provider at very affordable price with customized solution as per customers need. 
